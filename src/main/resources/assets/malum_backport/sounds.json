@@ -1,0 +1,337 @@
+{
+  "soulbinding_sequence_initiated": {
+    "subtitle": "malum_backport.subtitle.soulbinding_sequence_initiated",
+    "sounds": [
+      "malum_backport:brazier/brazier_start1",
+      "malum_backport:brazier/brazier_start2",
+      "malum_backport:brazier/brazier_start3"
+    ]
+  },
+  "soulbinding_brazier_accepts_offering": {
+    "subtitle": "malum_backport.subtitle.soulbinding_brazier_accepts_offering",
+    "sounds": [
+      "malum_backport:brazier/brazier_sacrifice1",
+      "malum_backport:brazier/brazier_sacrifice2",
+      "malum_backport:brazier/brazier_sacrifice3",
+      "malum_backport:brazier/brazier_sacrifice4"
+    ]
+  },
+  "soulbinding_sequence_completed": {
+    "subtitle": "malum_backport.subtitle.soulbinding_sequence_completed",
+    "sounds": [
+      "malum_backport:brazier/brazier_end1",
+      "malum_backport:brazier/brazier_end2",
+      "malum_backport:brazier/brazier_end3"
+    ]
+  },
+  "soulbinding_brazier_fuses": {
+    "subtitle": "malum_backport.subtitle.soulbinding_brazier_fuses",
+    "sounds": [
+      "malum_backport:brazier/brazier_loop"
+    ]
+  },
+  "warlock_blast": {
+    "subtitle": "malum_backport.subtitle.warlock_blast",
+    "sounds": [
+      "malum_backport:curiosities/geas/warlock_impact1",
+      "malum_backport:curiosities/geas/warlock_impact2"
+    ]
+  },
+  "reaper_cut": {
+    "subtitle": "malum_backport.subtitle.reaper_cut",
+    "sounds": [
+      "malum_backport:curiosities/geas/reaper_impact1",
+      "malum_backport:curiosities/geas/reaper_impact2",
+      "malum_backport:curiosities/geas/reaper_impact3",
+      "malum_backport:curiosities/geas/reaper_impact4"
+    ]
+  },
+  "berserker_wrath": {
+    "subtitle": "malum_backport.subtitle.berserker_wrath",
+    "sounds": [
+      "malum_backport:curiosities/geas/berserker_impact1",
+      "malum_backport:curiosities/geas/berserker_impact2",
+      "malum_backport:curiosities/geas/berserker_impact3",
+      "malum_backport:curiosities/geas/berserker_impact4"
+    ]
+  },
+  "patient_drowning": {
+    "subtitle": "malum_backport.subtitle.patient_drowning",
+    "sounds": [
+      "entity/player/hurt/drown1",
+      "entity/player/hurt/drown2",
+      "entity/player/hurt/drown3",
+      "entity/player/hurt/drown4"
+    ]
+  },
+  "desperate_need_cut": {
+    "subtitle": "malum_backport.subtitle.desperate_need_cut",
+    "sounds": [
+      "malum_backport:curiosities/geas/reaper_impact1",
+      "malum_backport:curiosities/geas/reaper_impact2",
+      "malum_backport:curiosities/geas/reaper_impact3",
+      "malum_backport:curiosities/geas/reaper_impact4"
+    ]
+  },
+  "combustion_whiplash": {
+    "subtitle": "malum_backport.subtitle.combustion_whiplash",
+    "sounds": [
+      "random/fizz"
+    ]
+  },
+  "wyrd_reconstruction": {
+    "subtitle": "malum_backport.subtitle.wyrd_reconstruction",
+    "sounds": [
+      "malum_backport:curiosities/geas/wyrd_reconstruction1",
+      "malum_backport:curiosities/geas/wyrd_reconstruction2"
+    ]
+  },
+  "malignant_metal_combo": {
+    "subtitle": "malum_backport.subtitle.malignant_metal_combo",
+    "sounds": [
+      "malum_backport:curiosities/motifs/malignant_crit1",
+      "malum_backport:curiosities/motifs/malignant_crit2",
+      "malum_backport:curiosities/motifs/malignant_crit3"
+    ]
+  },
+  "inverted_heart_impact": {
+    "subtitle": "malum_backport.subtitle.inverted_heart_impact",
+    "sounds": [
+      "malum_backport:curiosities/geas/soulwashing_impact1",
+      "malum_backport:curiosities/geas/soulwashing_impact2",
+      "malum_backport:curiosities/geas/soulwashing_impact3",
+      "malum_backport:curiosities/geas/soulwashing_impact4",
+      "malum_backport:curiosities/geas/soulwashing_impact5",
+      "malum_backport:curiosities/geas/soulwashing_impact6"
+    ]
+  },
+  "sundering_anchor_cuts": {
+    "subtitle": "malum_backport.subtitle.sundering_anchor_cuts",
+    "sounds": [
+      "malum_backport:curiosities/weapons/sundering_anchor/swing1",
+      "malum_backport:curiosities/weapons/sundering_anchor/swing2",
+      "malum_backport:curiosities/weapons/sundering_anchor/swing3",
+      "malum_backport:curiosities/weapons/sundering_anchor/swing4",
+      "malum_backport:curiosities/weapons/sundering_anchor/swing5",
+      "malum_backport:curiosities/weapons/sundering_anchor/swing6"
+    ]
+  },
+  "sundering_anchor_twists_gracefully": {
+    "subtitle": "malum_backport.subtitle.sundering_anchor_twists_gracefully",
+    "sounds": [
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing1",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing2",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing3",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing4",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing5",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing6"
+    ]
+  },
+  "sundering_anchor_lashes_out_ecstatically": {
+    "subtitle": "malum_backport.subtitle.sundering_anchor_lashes_out_ecstatically",
+    "sounds": [
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing1",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing2",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing3",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing4",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing5",
+      "malum_backport:curiosities/weapons/sundering_anchor/extra_swing6"
+    ]
+  },
+  "sundering_anchor_leaps_out_eagerly": {
+    "subtitle": "malum_backport.subtitle.sundering_anchor_leaps_out_eagerly",
+    "sounds": [
+      "malum_backport:curiosities/weapons/scythe/throw1",
+      "malum_backport:curiosities/weapons/scythe/throw2",
+      "malum_backport:curiosities/weapons/scythe/throw3"
+    ]
+  },
+  "sundering_anchor_returns_with_euphoria": {
+    "subtitle": "malum_backport.subtitle.sundering_anchor_returns_with_euphoria",
+    "sounds": [
+      "malum_backport:curiosities/weapons/scythe/catch1",
+      "malum_backport:curiosities/weapons/scythe/catch2"
+    ]
+  },
+  "the_worldsoul_shifts_slightly": {
+    "subtitle": "malum_backport.subtitle.the_worldsoul_shifts_slightly",
+    "sounds": [
+      "malum_backport:curiosities/motifs/worldsoul_minor_impact1",
+      "malum_backport:curiosities/motifs/worldsoul_minor_impact2",
+      "malum_backport:curiosities/motifs/worldsoul_minor_impact3"
+    ]
+  },
+  "the_worldsoul_shifts_erratically": {
+    "subtitle": "malum_backport.subtitle.the_worldsoul_shifts_erratically",
+    "sounds": [
+      "malum_backport:curiosities/motifs/worldsoul_impact1",
+      "malum_backport:curiosities/motifs/worldsoul_impact2",
+      "malum_backport:curiosities/motifs/worldsoul_impact3",
+      "malum_backport:curiosities/motifs/worldsoul_impact4",
+      "malum_backport:curiosities/motifs/worldsoul_impact5",
+      "malum_backport:curiosities/motifs/worldsoul_impact6"
+    ]
+  },
+  "the_worldsoul_reverberates": {
+    "subtitle": "malum_backport.subtitle.the_worldsoul_reverberates",
+    "sounds": [
+      "malum_backport:curiosities/motifs/worldsoul_reverb1",
+      "malum_backport:curiosities/motifs/worldsoul_reverb2",
+      "malum_backport:curiosities/motifs/worldsoul_reverb3"
+    ]
+  },
+  "ravenous_pouch_eats": {
+    "subtitle": "malum_backport.subtitle.ravenous_pouch_eats",
+    "sounds": [
+      "malum_backport:curiosities/pouch/ravenous/insert1",
+      "malum_backport:curiosities/pouch/ravenous/insert2",
+      "malum_backport:curiosities/pouch/ravenous/insert3",
+      "malum_backport:curiosities/pouch/ravenous/insert4",
+      "malum_backport:curiosities/pouch/ravenous/insert5",
+      "malum_backport:curiosities/pouch/ravenous/insert6",
+      "malum_backport:curiosities/pouch/ravenous/insert7"
+    ]
+  },
+  "scythe_ascension_launch": {
+    "subtitle": "malum_backport.subtitle.scythe_ascension_launch",
+    "sounds": [
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw1",
+        "pitch": 1.35,
+        "volume": 0.9
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw2",
+        "pitch": 1.35,
+        "volume": 0.9
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw3",
+        "pitch": 1.35,
+        "volume": 0.9
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw4",
+        "pitch": 1.35,
+        "volume": 0.9
+      }
+    ]
+  },
+  "spellweaving_tool_primed": {
+    "subtitle": "malum_backport.subtitle.spellweaving_tool_primed",
+    "sounds": [
+      "malum_backport:curiosities/spellweaving/prime_tool1",
+      "malum_backport:curiosities/spellweaving/prime_tool2"
+    ]
+  },
+  "spellweaving_tool_dampened": {
+    "subtitle": "malum_backport.subtitle.spellweaving_tool_dampened",
+    "sounds": [
+      "malum_backport:curiosities/spellweaving/dampen_tool1",
+      "malum_backport:curiosities/spellweaving/dampen_tool2"
+    ]
+  },
+  "spellwoven_sprite_spawns": {
+    "subtitle": "malum_backport.subtitle.spellwoven_sprite_spawns",
+    "sounds": [
+      "malum_backport:curiosities/spellweaving/spell_spawn1",
+      "malum_backport:curiosities/spellweaving/spell_spawn2",
+      "malum_backport:curiosities/spellweaving/spell_spawn3",
+      "malum_backport:curiosities/spellweaving/spell_spawn4"
+    ]
+  },
+  "spellwoven_sprite_harvests": {
+    "subtitle": "malum_backport.subtitle.spellwoven_sprite_harvests",
+    "sounds": [
+      "malum_backport:curiosities/spellweaving/spell_mine1",
+      "malum_backport:curiosities/spellweaving/spell_mine2",
+      "malum_backport:curiosities/spellweaving/spell_mine3",
+      "malum_backport:curiosities/spellweaving/spell_mine4"
+    ]
+  },
+  "spellwoven_sprite_returns": {
+    "subtitle": "malum_backport.subtitle.spellwoven_sprite_returns",
+    "sounds": [
+      "malum_backport:curiosities/spellweaving/spell_vanish1",
+      "malum_backport:curiosities/spellweaving/spell_vanish2",
+      "malum_backport:curiosities/spellweaving/spell_vanish3",
+      "malum_backport:curiosities/spellweaving/spell_vanish4"
+    ]
+  },
+  "avarice_collected": {
+    "subtitle": "malum_backport.subtitle.avarice_collected",
+    "sounds": [
+      "malum_backport:curiosities/avarice/collect1",
+      "malum_backport:curiosities/avarice/collect2",
+      "malum_backport:curiosities/avarice/collect3",
+      "malum_backport:curiosities/avarice/collect4"
+    ]
+  },
+  "avarice_grants_fortune": {
+    "subtitle": "malum_backport.subtitle.avarice_grants_fortune",
+    "sounds": [
+      "malum_backport:curiosities/avarice/fortune1",
+      "malum_backport:curiosities/avarice/fortune2",
+      "malum_backport:curiosities/avarice/fortune3",
+      "malum_backport:curiosities/avarice/fortune4"
+    ]
+  },
+  "malignant_aegis_grow": {
+    "subtitle": "malum_backport.subtitle.malignant_aegis_grow",
+    "sounds": [
+      "malum_backport:curiosities/malignant_aegis/grow1",
+      "malum_backport:curiosities/malignant_aegis/grow2",
+      "malum_backport:curiosities/malignant_aegis/grow3",
+      "malum_backport:curiosities/malignant_aegis/grow4"
+    ]
+  },
+  "malignant_aegis_fully_charged": {
+    "subtitle": "malum_backport.subtitle.malignant_aegis_fully_charged",
+    "sounds": [
+      "malum_backport:curiosities/malignant_aegis/full1",
+      "malum_backport:curiosities/malignant_aegis/full2"
+    ]
+  },
+  "malignant_aegis_hit": {
+    "subtitle": "malum_backport.subtitle.malignant_aegis_hit",
+    "sounds": [
+      "malum_backport:curiosities/malignant_aegis/block1",
+      "malum_backport:curiosities/malignant_aegis/block2",
+      "malum_backport:curiosities/malignant_aegis/block3",
+      "malum_backport:curiosities/malignant_aegis/block4"
+    ]
+  },
+  "malignant_aegis_deplete": {
+    "subtitle": "malum_backport.subtitle.malignant_aegis_deplete",
+    "sounds": [
+      "malum_backport:curiosities/malignant_aegis/break1",
+      "malum_backport:curiosities/malignant_aegis/break2",
+      "malum_backport:curiosities/malignant_aegis/break3"
+    ]
+  },
+  "wind_burst": {
+    "subtitle": "malum_backport.subtitle.wind_burst",
+    "sounds": [
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw1",
+        "pitch": 1.2,
+        "volume": 1.0
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw2",
+        "pitch": 1.2,
+        "volume": 1.0
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw3",
+        "pitch": 1.2,
+        "volume": 1.0
+      },
+      {
+        "name": "malum_backport:curiosities/weapons/scythe/throw4",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  }
+}

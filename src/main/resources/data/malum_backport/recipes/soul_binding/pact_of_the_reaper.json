@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:processed_soulstone",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "malum:grim_talc",
+      "count": 4
+    },
+    {
+      "item": "malum:hex_ash",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_reaper",
+  "spirits": [
+    {
+      "type": "wicked",
+      "count": 16
+    },
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "infernal",
+      "count": 16
+    }
+  ]
+}

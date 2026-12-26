@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#malum:soul_hunter_weapon",
+    "#malum:spirit",
+    "#malum:metal_nodes",
+    "#curios:ring",
+    "#curios:necklace",
+    "#curios:belt",
+    "#curios:brooch",
+    "#curios:rune",
+    "malum:totemic_staff",
+    "malum:tuning_fork",
+    "malum:lamplighters_tongs",
+    "malum:encyclopedia_arcana",
+    "malum:encyclopedia_esoterica"
+  ]
+}

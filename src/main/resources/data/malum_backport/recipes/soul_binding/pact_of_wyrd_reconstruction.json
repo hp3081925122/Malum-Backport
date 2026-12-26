@@ -1,0 +1,40 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:blaze_powder",
+    "count": 16
+  },
+  "extra_items": [
+    {
+      "item": "malum:living_flesh",
+      "count": 8
+    },
+    {
+      "item": "minecraft:rotten_flesh",
+      "count": 8
+    },
+    {
+      "item": "minecraft:ghast_tear",
+      "count": 8
+    }
+  ],
+  "result": "malum_backport:pact_of_wyrd_reconstruction",
+  "spirits": [
+    {
+      "type": "sacred",
+      "count": 32
+    },
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "earthen",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:void",
+    "malum_backport:karmic",
+    "malum_backport:scythe_combo",
+    "malum_backport:scythe_maelstrom",
+    "malum_backport:sundering_anchor_physical_combo",
+    "malum_backport:sundering_anchor_magic_combo",
+    "malum_backport:unmakers_disdain_combo",
+    "malum_backport:desperate_need_cut",
+    "malum_backport:desperate_need_withdrawal"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:raw_soulstone",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "malum:hex_ash",
+      "count": 8
+    },
+    {
+      "item": "malum:warp_flux",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_shattering_addict",
+  "spirits": [
+    {
+      "type": "eldritch",
+      "count": 16
+    },
+    {
+      "type": "wicked",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:sundering_anchor_physical_combo",
+    "malum_backport:sundering_anchor_magic_combo"
+  ]
+}

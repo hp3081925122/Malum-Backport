@@ -1,0 +1,40 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:blaze_powder",
+    "count": 16
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:tnt",
+      "count": 8
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "count": 8
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 8
+    }
+  ],
+  "result": "malum_backport:pact_of_the_blastweaver",
+  "spirits": [
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "infernal",
+      "count": 32
+    },
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    }
+  ]
+}

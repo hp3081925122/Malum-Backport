@@ -1,0 +1,26 @@
+{
+  "type": "malum:spirit_focusing",
+  "durabilityCost": 1,
+  "input": {
+    "item": "malum_backport:zephyr_impetus"
+  },
+  "output": {
+    "item": "malum_backport:wind_nucleus",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 2
+    },
+    {
+      "type": "arcane",
+      "count": 2
+    },
+    {
+      "type": "wicked",
+      "count": 2
+    }
+  ],
+  "time": 2700
+}

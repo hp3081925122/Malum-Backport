@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:feather",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:arrow",
+      "count": 8
+    },
+    {
+      "item": "malum:astral_weave",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_continuing_shot",
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "wicked",
+      "count": 16
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    }
+  ]
+}

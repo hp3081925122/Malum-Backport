@@ -1,0 +1,30 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:ornate_ring",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "tag": "forge:ingots/iron",
+      "count": 6
+    },
+    {
+      "item": "malum_backport:wind_nucleus",
+      "count": 8
+    }
+  ],
+  "output": {
+    "item": "malum_backport:ring_of_the_howling_maelstrom"
+  },
+  "spirits": [
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "aerial",
+      "count": 32
+    }
+  ]
+}

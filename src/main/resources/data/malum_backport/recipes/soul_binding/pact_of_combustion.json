@@ -1,0 +1,28 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:gunpowder",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:blaze_powder",
+      "count": 8
+    },
+    {
+      "item": "malum:blazing_quartz",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_combustion",
+  "spirits": [
+    {
+      "type": "infernal",
+      "count": 16
+    },
+    {
+      "type": "wicked",
+      "count": 16
+    }
+  ]
+}

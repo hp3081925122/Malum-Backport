@@ -1,0 +1,7 @@
+{
+  "size": 2,
+  "icon": "malum_backport:slot/empty_geas_slot",
+  "add_cosmetic": false,
+  "render_toggle": false,
+  "drop_rule": "ALWAYS_KEEP"
+}

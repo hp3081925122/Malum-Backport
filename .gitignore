@@ -1,0 +1,33 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+run-data
+logs
+
+# 开发过程迁移文档不推送到 GitHub
+迁移文档.md
+*迁移文档*.md
+*盘点清单*.md
+docs/迁移/
+
+# Files from Forge MDK
+forge*changelog.txt

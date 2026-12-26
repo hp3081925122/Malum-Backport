@@ -1,0 +1,38 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:alchemical_impetus",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "malum:iron_node",
+      "count": 6
+    },
+    {
+      "item": "malum_backport:wind_nucleus",
+      "count": 8
+    },
+    {
+      "item": "malum:hallowed_gold_ingot",
+      "count": 4
+    },
+    {
+      "item": "malum:cthonic_gold",
+      "count": 1
+    }
+  ],
+  "output": {
+    "item": "malum_backport:zephyr_impetus"
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "arcane",
+      "count": 16
+    }
+  ]
+}

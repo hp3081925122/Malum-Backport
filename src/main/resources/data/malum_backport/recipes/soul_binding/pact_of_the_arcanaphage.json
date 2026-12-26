@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:raw_soulstone",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "malum:warp_flux",
+      "count": 8
+    },
+    {
+      "item": "malum:soul_stained_steel_plating",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_arcanaphage",
+  "spirits": [
+    {
+      "type": "eldritch",
+      "count": 16
+    },
+    {
+      "type": "arcane",
+      "count": 16
+    },
+    {
+      "type": "wicked",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:sundering_anchor",
+    "malum_backport:unwinding_chaos",
+    "malum_backport:spellweaving_pickaxe",
+    "malum_backport:spellweaving_axe"
+  ]
+}

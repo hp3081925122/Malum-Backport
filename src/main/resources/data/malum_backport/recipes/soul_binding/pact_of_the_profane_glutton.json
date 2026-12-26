@@ -1,0 +1,40 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:rotting_essence",
+    "count": 16
+  },
+  "extra_items": [
+    {
+      "item": "malum:living_flesh",
+      "count": 8
+    },
+    {
+      "item": "minecraft:rotten_flesh",
+      "count": 8
+    },
+    {
+      "item": "minecraft:spider_eye",
+      "count": 8
+    }
+  ],
+  "result": "malum_backport:pact_of_the_profane_glutton",
+  "spirits": [
+    {
+      "type": "earthen",
+      "count": 32
+    },
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "eldritch",
+      "count": 16
+    }
+  ]
+}

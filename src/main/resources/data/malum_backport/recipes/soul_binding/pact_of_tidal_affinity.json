@@ -1,0 +1,40 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:heart_of_the_sea",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:prismarine_shard",
+      "count": 8
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "count": 8
+    },
+    {
+      "item": "minecraft:kelp",
+      "count": 8
+    }
+  ],
+  "result": "malum_backport:pact_of_tidal_affinity",
+  "spirits": [
+    {
+      "type": "aqueous",
+      "count": 32
+    },
+    {
+      "type": "sacred",
+      "count": 32
+    },
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "eldritch",
+      "count": 16
+    }
+  ]
+}

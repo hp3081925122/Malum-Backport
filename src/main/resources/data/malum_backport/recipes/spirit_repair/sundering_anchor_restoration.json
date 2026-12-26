@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_repair",
+  "durabilityPercentage": 0.75,
+  "inputs": [
+    "malum_backport:sundering_anchor"
+  ],
+  "itemIdRegex": "none",
+  "modIdRegex": "",
+  "repairMaterial": {
+    "item": "malum:living_flesh",
+    "count": 8
+  },
+  "spirits": [
+    {
+      "type": "eldritch",
+      "count": 32
+    },
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "aqueous",
+      "count": 32
+    }
+  ]
+}

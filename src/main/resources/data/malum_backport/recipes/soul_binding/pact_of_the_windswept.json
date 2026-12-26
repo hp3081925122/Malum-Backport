@@ -1,0 +1,28 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:feather",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:leather",
+      "count": 8
+    },
+    {
+      "item": "malum:astral_weave",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_windswept",
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "earthen",
+      "count": 16
+    }
+  ]
+}

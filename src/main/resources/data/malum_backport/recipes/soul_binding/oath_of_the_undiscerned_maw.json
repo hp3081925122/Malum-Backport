@@ -1,0 +1,28 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:malignant_pewter_plating",
+    "count": 8
+  },
+  "extra_items": [
+    {
+      "item": "malum:living_flesh",
+      "count": 12
+    }
+  ],
+  "result": "malum_backport:oath_of_the_undiscerned_maw",
+  "spirits": [
+    {
+      "type": "sacred",
+      "count": 32
+    },
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "eldritch",
+      "count": 32
+    }
+  ]
+}

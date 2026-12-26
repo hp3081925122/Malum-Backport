@@ -1,0 +1,47 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:mnemonic_hex_staff",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "malum:fused_consciousness",
+      "count": 1
+    },
+    {
+      "item": "malum:auric_embers",
+      "count": 8
+    },
+    {
+      "item": "malum:malignant_pewter_plating",
+      "count": 4
+    }
+  ],
+  "output": {
+    "item": "malum_backport:unwinding_chaos"
+  },
+  "spirits": [
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "infernal",
+      "count": 32
+    },
+    {
+      "type": "aqueous",
+      "count": 32
+    },
+    {
+      "type": "eldritch",
+      "count": 32
+    }
+  ],
+  "useNbtFromInput": true
+}

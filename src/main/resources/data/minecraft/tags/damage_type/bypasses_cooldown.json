@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:void",
+    "malum_backport:karmic",
+    "malum_backport:scythe_combo",
+    "malum_backport:scythe_maelstrom",
+    "malum_backport:tyrving",
+    "malum_backport:sundering_anchor_physical_combo",
+    "malum_backport:sundering_anchor_magic_combo",
+    "malum_backport:warlock_spirit_impact",
+    "malum_backport:berserker_spirit_impact",
+    "malum_backport:desperate_need_cut",
+    "malum_backport:desperate_need_withdrawal",
+    "malum_backport:unmakers_disdain_combo",
+    "malum_backport:inverted_heart_retaliation",
+    "malum_backport:inverted_heart_propagation"
+  ]
+}

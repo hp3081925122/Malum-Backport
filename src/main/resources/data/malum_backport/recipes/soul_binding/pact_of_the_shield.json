@@ -1,0 +1,28 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:soul_stained_steel_plating",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "malum:processed_soulstone",
+      "count": 8
+    }
+  ],
+  "result": "malum_backport:pact_of_the_shield",
+  "spirits": [
+    {
+      "type": "arcane",
+      "count": 16
+    },
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    }
+  ]
+}

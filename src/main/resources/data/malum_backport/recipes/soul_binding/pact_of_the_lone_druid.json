@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "tag": "minecraft:saplings",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:chain",
+      "count": 8
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 4
+    }
+  ],
+  "result": "malum_backport:pact_of_the_lone_druid",
+  "spirits": [
+    {
+      "type": "earthen",
+      "count": 16
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "arcane",
+      "count": 16
+    }
+  ]
+}

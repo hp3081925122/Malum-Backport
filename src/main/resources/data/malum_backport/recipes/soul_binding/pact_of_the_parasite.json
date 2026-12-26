@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:living_flesh",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:glistering_melon_slice",
+      "count": 4
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "count": 1
+    }
+  ],
+  "result": "malum_backport:pact_of_the_parasite",
+  "spirits": [
+    {
+      "type": "sacred",
+      "count": 16
+    },
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "earthen",
+      "count": 16
+    }
+  ]
+}

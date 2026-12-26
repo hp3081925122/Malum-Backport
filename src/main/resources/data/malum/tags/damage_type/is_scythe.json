@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:scythe_combo",
+    "malum_backport:scythe_maelstrom",
+    "malum_backport:desperate_need_cut"
+  ]
+}

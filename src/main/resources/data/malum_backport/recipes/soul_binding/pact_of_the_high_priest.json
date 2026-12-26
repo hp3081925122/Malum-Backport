@@ -1,0 +1,32 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "minecraft:prismarine_crystals",
+    "count": 12
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:prismarine_shard",
+      "count": 8
+    },
+    {
+      "item": "minecraft:nautilus_shell",
+      "count": 2
+    }
+  ],
+  "result": "malum_backport:pact_of_the_high_priest",
+  "spirits": [
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "aerial",
+      "count": 16
+    },
+    {
+      "type": "earthen",
+      "count": 16
+    }
+  ]
+}

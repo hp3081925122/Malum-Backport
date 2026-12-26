@@ -1,0 +1,40 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:rotting_essence",
+    "count": 8
+  },
+  "extra_items": [
+    {
+      "item": "malum:living_flesh",
+      "count": 16
+    },
+    {
+      "item": "malum:grim_talc",
+      "count": 16
+    },
+    {
+      "item": "minecraft:rotten_flesh",
+      "count": 16
+    }
+  ],
+  "result": "malum_backport:pact_of_the_berserker",
+  "spirits": [
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "infernal",
+      "count": 16
+    },
+    {
+      "type": "eldritch",
+      "count": 16
+    }
+  ]
+}

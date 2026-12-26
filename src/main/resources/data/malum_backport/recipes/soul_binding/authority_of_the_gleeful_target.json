@@ -1,0 +1,56 @@
+{
+  "type": "malum_backport:soul_binding",
+  "input": {
+    "item": "malum:fused_consciousness",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "malum:malignant_pewter_plating",
+      "count": 16
+    },
+    {
+      "item": "malum:living_flesh",
+      "count": 16
+    },
+    {
+      "item": "malum:void_salts",
+      "count": 16
+    }
+  ],
+  "result": "malum_backport:authority_of_the_gleeful_target",
+  "spirits": [
+    {
+      "type": "sacred",
+      "count": 32
+    },
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "eldritch",
+      "count": 32
+    },
+    {
+      "type": "aerial",
+      "count": 32
+    },
+    {
+      "type": "aqueous",
+      "count": 32
+    },
+    {
+      "type": "earthen",
+      "count": 32
+    },
+    {
+      "type": "infernal",
+      "count": 32
+    }
+  ]
+}
