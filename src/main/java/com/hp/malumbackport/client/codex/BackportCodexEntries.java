@@ -192,6 +192,23 @@ public class BackportCodexEntries {
                         SpiritInfusionPage.fromOutput(ModItems.BLIGHTROOT.get())
                 ))
         );
+
+        // 方案 B 补全：奥术塔尖与灵魂织锦袋
+        add(entries, "arcana_pylon", 15, 9, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.ARCANA_PYLON).setStyle(BookWidgetStyle.GILDED_RUNEWOOD))
+                .addPage(new HeadlineTextPage("arcana_pylon", "arcana_pylon.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.ARCANA_PYLON.get()))
+        );
+        add(entries, "soulwoven_pouch", 13, 6, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.SOULWOVEN_POUCH).setStyle(BookWidgetStyle.RUNEWOOD))
+                .addPage(new HeadlineTextPage("soulwoven_pouch", "soulwoven_pouch.1"))
+                .addPage(new CraftingPage(
+                        ModItems.SOULWOVEN_POUCH.get(),
+                        net.minecraft.world.item.Items.AIR, net.minecraft.world.item.Items.STRING, net.minecraft.world.item.Items.AIR,
+                        net.minecraft.world.item.Items.AIR, ModItems.SOULWOVEN_SILK.get(), net.minecraft.world.item.Items.AIR,
+                        net.minecraft.world.item.Items.AIR, net.minecraft.world.item.Items.AIR, net.minecraft.world.item.Items.AIR
+                ))
+        );
     }
 
     private static void setupVoidEntries(List<PlacedBookEntry> entries) {

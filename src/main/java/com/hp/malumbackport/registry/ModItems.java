@@ -6,11 +6,13 @@ import com.hp.malumbackport.content.augment.CausticCatalystItem;
 import com.hp.malumbackport.content.augment.ResonanceTunerItem;
 import com.hp.malumbackport.content.augment.SuspiciousDeviceItem;
 import com.hp.malumbackport.content.augment.SympathyDriveItem;
+import com.hp.malumbackport.content.item.BackportChestBoatItem;
 import com.hp.malumbackport.content.item.CurioHowlingMaelstromRing;
 import com.hp.malumbackport.content.item.CurioRisingEdgeRing;
 import com.hp.malumbackport.content.item.GeasItem;
 import com.hp.malumbackport.content.item.ParacausalFlameItem;
 import com.hp.malumbackport.content.item.RavenousPouchItem;
+import com.hp.malumbackport.content.item.SoulwovenPouchItem;
 import com.hp.malumbackport.content.item.SpellweavingAxeItem;
 import com.hp.malumbackport.content.item.SpellweavingPickaxeItem;
 import com.hp.malumbackport.content.item.SunderingAnchorItem;
@@ -136,6 +138,34 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<SoulwovenBannerBlockItem> SOULWOVEN_BANNER = ITEMS.register("soulwoven_banner",
             () -> new SoulwovenBannerBlockItem(ModBlocks.SOULWOVEN_BANNER.get(), new Item.Properties()));
+
+    // ======================== 方案 B 补全：奥术塔尖、灵魂织锦袋、带箱船、展示底座/架、木门与活板门（20 项） ========================
+    public static final RegistryObject<Item> ARCANA_PYLON = blockItem("arcana_pylon", ModBlocks.ARCANA_PYLON);
+    public static final RegistryObject<SoulwovenPouchItem> SOULWOVEN_POUCH = ITEMS.register("soulwoven_pouch",
+            () -> new SoulwovenPouchItem(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<BackportChestBoatItem> RUNEWOOD_CHEST_BOAT = ITEMS.register("runewood_chest_boat",
+            () -> new BackportChestBoatItem(false, new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<BackportChestBoatItem> SOULWOOD_CHEST_BOAT = ITEMS.register("soulwood_chest_boat",
+            () -> new BackportChestBoatItem(true, new Item.Properties().stacksTo(1)));
+
+    public static final RegistryObject<Item> GILDED_RUNEWOOD_ITEM_PEDESTAL = blockItem("gilded_runewood_item_pedestal", ModBlocks.GILDED_RUNEWOOD_ITEM_PEDESTAL);
+    public static final RegistryObject<Item> GILDED_RUNEWOOD_ITEM_STAND = blockItem("gilded_runewood_item_stand", ModBlocks.GILDED_RUNEWOOD_ITEM_STAND);
+    public static final RegistryObject<Item> ORNATE_SOULWOOD_ITEM_PEDESTAL = blockItem("ornate_soulwood_item_pedestal", ModBlocks.ORNATE_SOULWOOD_ITEM_PEDESTAL);
+    public static final RegistryObject<Item> ORNATE_SOULWOOD_ITEM_STAND = blockItem("ornate_soulwood_item_stand", ModBlocks.ORNATE_SOULWOOD_ITEM_STAND);
+
+    public static final RegistryObject<Item> RUNEWOOD_BOARDS_DOOR = blockItem("runewood_boards_door", ModBlocks.RUNEWOOD_BOARDS_DOOR);
+    public static final RegistryObject<Item> RUNEWOOD_BOARDS_TRAPDOOR = blockItem("runewood_boards_trapdoor", ModBlocks.RUNEWOOD_BOARDS_TRAPDOOR);
+    public static final RegistryObject<Item> BOLTED_RUNEWOOD_DOOR = blockItem("bolted_runewood_door", ModBlocks.BOLTED_RUNEWOOD_DOOR);
+    public static final RegistryObject<Item> BOLTED_RUNEWOOD_TRAPDOOR = blockItem("bolted_runewood_trapdoor", ModBlocks.BOLTED_RUNEWOOD_TRAPDOOR);
+    public static final RegistryObject<Item> BOLTED_RUNEWOOD_BOARDS_DOOR = blockItem("bolted_runewood_boards_door", ModBlocks.BOLTED_RUNEWOOD_BOARDS_DOOR);
+    public static final RegistryObject<Item> BOLTED_RUNEWOOD_BOARDS_TRAPDOOR = blockItem("bolted_runewood_boards_trapdoor", ModBlocks.BOLTED_RUNEWOOD_BOARDS_TRAPDOOR);
+
+    public static final RegistryObject<Item> SOULWOOD_BOARDS_DOOR = blockItem("soulwood_boards_door", ModBlocks.SOULWOOD_BOARDS_DOOR);
+    public static final RegistryObject<Item> SOULWOOD_BOARDS_TRAPDOOR = blockItem("soulwood_boards_trapdoor", ModBlocks.SOULWOOD_BOARDS_TRAPDOOR);
+    public static final RegistryObject<Item> BOLTED_SOULWOOD_DOOR = blockItem("bolted_soulwood_door", ModBlocks.BOLTED_SOULWOOD_DOOR);
+    public static final RegistryObject<Item> BOLTED_SOULWOOD_TRAPDOOR = blockItem("bolted_soulwood_trapdoor", ModBlocks.BOLTED_SOULWOOD_TRAPDOOR);
+    public static final RegistryObject<Item> BOLTED_SOULWOOD_BOARDS_DOOR = blockItem("bolted_soulwood_boards_door", ModBlocks.BOLTED_SOULWOOD_BOARDS_DOOR);
+    public static final RegistryObject<Item> BOLTED_SOULWOOD_BOARDS_TRAPDOOR = blockItem("bolted_soulwood_boards_trapdoor", ModBlocks.BOLTED_SOULWOOD_BOARDS_TRAPDOOR);
 
     private static RegistryObject<Item> blockItem(String name, RegistryObject<Block> block) {
         return ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));

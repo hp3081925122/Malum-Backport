@@ -5,6 +5,7 @@ import com.hp.malumbackport.content.augment.CoreAugmentHandler;
 import com.hp.malumbackport.content.effect.LiftedEffect;
 import com.hp.malumbackport.content.enchantment.CapacitorEnchantment;
 import com.hp.malumbackport.content.item.RavenousPouchItem;
+import com.hp.malumbackport.content.item.SoulwovenPouchItem;
 import com.hp.malumbackport.content.item.SpellweavingEqualityReloadListener;
 import com.hp.malumbackport.content.item.SpellweavingPickaxeItem;
 import com.hp.malumbackport.content.item.UnwindingChaosStaffItem;
@@ -92,6 +93,7 @@ public class MalumBackport {
         CapacitorEnchantment.registerEvents();
         UnwindingChaosStaffItem.registerEvents();
         RavenousPouchItem.registerEvents();
+        SoulwovenPouchItem.registerEvents();
         SpellweavingPickaxeItem.registerEvents();
         SpellweavingEqualityReloadListener.registerEvents();
         forgeBus.addListener(LiftedEffect::onEntityFall);

@@ -3,6 +3,22 @@
   "values": [
     "malum_backport:waveform_runewood_totem_base",
     "malum_backport:waveform_soulwood_totem_base",
-    "malum_backport:soulwoven_banner"
+    "malum_backport:soulwoven_banner",
+    "malum_backport:gilded_runewood_item_pedestal",
+    "malum_backport:gilded_runewood_item_stand",
+    "malum_backport:ornate_soulwood_item_pedestal",
+    "malum_backport:ornate_soulwood_item_stand",
+    "malum_backport:runewood_boards_door",
+    "malum_backport:bolted_runewood_door",
+    "malum_backport:bolted_runewood_boards_door",
+    "malum_backport:soulwood_boards_door",
+    "malum_backport:bolted_soulwood_door",
+    "malum_backport:bolted_soulwood_boards_door",
+    "malum_backport:runewood_boards_trapdoor",
+    "malum_backport:bolted_runewood_trapdoor",
+    "malum_backport:bolted_runewood_boards_trapdoor",
+    "malum_backport:soulwood_boards_trapdoor",
+    "malum_backport:bolted_soulwood_trapdoor",
+    "malum_backport:bolted_soulwood_boards_trapdoor"
   ]
 }

@@ -76,6 +76,26 @@ public class ModCreativeTabs {
 
                         // 二期灵魂织锦丝绸与全部 14 种旗帜纹样
                         output.accept(ModItems.SOULWOVEN_SILK.get());
+                        output.accept(ModItems.SOULWOVEN_POUCH.get());
+                        output.accept(ModItems.ARCANA_PYLON.get());
+                        output.accept(ModItems.RUNEWOOD_CHEST_BOAT.get());
+                        output.accept(ModItems.SOULWOOD_CHEST_BOAT.get());
+                        output.accept(ModItems.GILDED_RUNEWOOD_ITEM_PEDESTAL.get());
+                        output.accept(ModItems.GILDED_RUNEWOOD_ITEM_STAND.get());
+                        output.accept(ModItems.ORNATE_SOULWOOD_ITEM_PEDESTAL.get());
+                        output.accept(ModItems.ORNATE_SOULWOOD_ITEM_STAND.get());
+                        output.accept(ModItems.RUNEWOOD_BOARDS_DOOR.get());
+                        output.accept(ModItems.RUNEWOOD_BOARDS_TRAPDOOR.get());
+                        output.accept(ModItems.BOLTED_RUNEWOOD_DOOR.get());
+                        output.accept(ModItems.BOLTED_RUNEWOOD_TRAPDOOR.get());
+                        output.accept(ModItems.BOLTED_RUNEWOOD_BOARDS_DOOR.get());
+                        output.accept(ModItems.BOLTED_RUNEWOOD_BOARDS_TRAPDOOR.get());
+                        output.accept(ModItems.SOULWOOD_BOARDS_DOOR.get());
+                        output.accept(ModItems.SOULWOOD_BOARDS_TRAPDOOR.get());
+                        output.accept(ModItems.BOLTED_SOULWOOD_DOOR.get());
+                        output.accept(ModItems.BOLTED_SOULWOOD_TRAPDOOR.get());
+                        output.accept(ModItems.BOLTED_SOULWOOD_BOARDS_DOOR.get());
+                        output.accept(ModItems.BOLTED_SOULWOOD_BOARDS_TRAPDOOR.get());
                         for (ItemStack banner : SoulwovenBannerBlockItem.getAllPatternStacks(ModItems.SOULWOVEN_BANNER.get())) {
                             output.accept(banner);
                         }

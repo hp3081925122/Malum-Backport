@@ -1,6 +1,7 @@
 package com.hp.malumbackport.registry;
 
 import com.hp.malumbackport.MalumBackport;
+import com.hp.malumbackport.content.entity.BackportChestBoatEntity;
 import com.hp.malumbackport.content.entity.EntropicFlameBoltEntity;
 import com.hp.malumbackport.content.entity.LocalizedMaelstromEntity;
 import com.hp.malumbackport.content.entity.SpellweaverToolEffectActivatorEntity;
@@ -51,4 +52,11 @@ public class ModEntities {
                             .clientTrackingRange(4)
                             .updateInterval(1)
                             .build(MalumBackport.id("spellweaver_tool_effect_activator").toString()));
+
+    public static final RegistryObject<EntityType<BackportChestBoatEntity>> BACKPORT_CHEST_BOAT =
+            ENTITY_TYPES.register("chest_boat",
+                    () -> EntityType.Builder.<BackportChestBoatEntity>of(BackportChestBoatEntity::new, MobCategory.MISC)
+                            .sized(1.375f, 0.5625f)
+                            .clientTrackingRange(10)
+                            .build(MalumBackport.id("chest_boat").toString()));
 }

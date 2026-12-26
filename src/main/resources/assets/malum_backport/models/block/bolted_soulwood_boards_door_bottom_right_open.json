@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right_open",
+  "textures": {
+    "bottom": "malum_backport:block/soulwood/bolted_soulwood_boards_door_bottom",
+    "top": "malum_backport:block/soulwood/bolted_soulwood_boards_door_top"
+  }
+}

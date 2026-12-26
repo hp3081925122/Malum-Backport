@@ -17,6 +17,8 @@ import com.hp.malumbackport.content.waveform.WaveformTotemBaseBlock;
 import com.hp.malumbackport.content.waveform.WaveformTotemBaseBlockEntity;
 import com.hp.malumbackport.content.waveform.WindTunnelBlock;
 import com.hp.malumbackport.content.waveform.WindTunnelBlockEntity;
+import com.hp.malumbackport.content.world.ArcanaPylonBlock;
+import com.hp.malumbackport.content.world.BackportStorageBlockEntities;
 import com.hp.malumbackport.content.world.BlightCoverageBlock;
 import com.hp.malumbackport.content.world.BlightPlantBlock;
 import com.hp.malumbackport.content.world.LargeStrangeCrystalBlock;
@@ -25,13 +27,18 @@ import com.hp.malumbackport.content.world.SoulwovenBannerBlock;
 import com.hp.malumbackport.content.world.StrangeCrystalBlock;
 import com.hp.malumbackport.content.world.StrangeRootBlock;
 import com.hp.malumbackport.content.world.VarnishedTerracottaBlock;
+import com.sammy.malum.common.block.storage.pedestal.WoodItemPedestalBlock;
+import com.sammy.malum.common.block.storage.stand.ItemStandBlock;
 import com.sammy.malum.registry.common.SoundRegistry;
 import com.sammy.malum.registry.common.block.BlockRegistry;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.TrapDoorBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -150,6 +157,88 @@ public class ModBlocks {
     public static final RegistryObject<Block> POTTED_BLIGHTROOT = registerPotted("potted_blightroot", BLIGHTROOT);
     public static final RegistryObject<Block> POTTED_BLIGHTPEARL = registerPotted("potted_blightpearl", BLIGHTPEARL);
     public static final RegistryObject<Block> POTTED_STRANGEROOT = registerPotted("potted_strangeroot", STRANGEROOT);
+
+    // ======================== 方案 B 补全：奥术塔尖、展示底座/架、12 种木门与活板门（18 个） ========================
+    public static final RegistryObject<Block> ARCANA_PYLON = BLOCKS.register("arcana_pylon",
+            () -> new ArcanaPylonBlock(new LodestoneBlockProperties()
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .strength(3.0F, 12.0F)
+                    .noOcclusion()
+                    .setCutoutRenderType()
+                    .sound(SoundType.STONE)
+                    .needsPickaxe()));
+
+    public static final RegistryObject<Block> ARCANA_PYLON_COMPONENT = BLOCKS.register("arcana_pylon_component",
+            () -> new ArcanaPylonBlock.ComponentBlock(new LodestoneBlockProperties()
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .strength(3.0F, 12.0F)
+                    .noOcclusion()
+                    .setCutoutRenderType()
+                    .sound(SoundType.STONE)
+                    .needsPickaxe()));
+
+    public static final RegistryObject<Block> GILDED_RUNEWOOD_ITEM_PEDESTAL = BLOCKS.register("gilded_runewood_item_pedestal",
+            () -> new WoodItemPedestalBlock<BackportStorageBlockEntities.Pedestal>(woodDisplayProperties(false))
+                    .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_PEDESTAL));
+    public static final RegistryObject<Block> GILDED_RUNEWOOD_ITEM_STAND = BLOCKS.register("gilded_runewood_item_stand",
+            () -> new ItemStandBlock<BackportStorageBlockEntities.Stand>(woodDisplayProperties(false))
+                    .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_STAND));
+    public static final RegistryObject<Block> ORNATE_SOULWOOD_ITEM_PEDESTAL = BLOCKS.register("ornate_soulwood_item_pedestal",
+            () -> new WoodItemPedestalBlock<BackportStorageBlockEntities.Pedestal>(woodDisplayProperties(true))
+                    .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_PEDESTAL));
+    public static final RegistryObject<Block> ORNATE_SOULWOOD_ITEM_STAND = BLOCKS.register("ornate_soulwood_item_stand",
+            () -> new ItemStandBlock<BackportStorageBlockEntities.Stand>(woodDisplayProperties(true))
+                    .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_STAND));
+
+    public static final RegistryObject<Block> RUNEWOOD_BOARDS_DOOR = registerWoodDoor("runewood_boards_door", false);
+    public static final RegistryObject<Block> RUNEWOOD_BOARDS_TRAPDOOR = registerWoodTrapdoor("runewood_boards_trapdoor", false);
+    public static final RegistryObject<Block> BOLTED_RUNEWOOD_DOOR = registerWoodDoor("bolted_runewood_door", false);
+    public static final RegistryObject<Block> BOLTED_RUNEWOOD_TRAPDOOR = registerWoodTrapdoor("bolted_runewood_trapdoor", false);
+    public static final RegistryObject<Block> BOLTED_RUNEWOOD_BOARDS_DOOR = registerWoodDoor("bolted_runewood_boards_door", false);
+    public static final RegistryObject<Block> BOLTED_RUNEWOOD_BOARDS_TRAPDOOR = registerWoodTrapdoor("bolted_runewood_boards_trapdoor", false);
+
+    public static final RegistryObject<Block> SOULWOOD_BOARDS_DOOR = registerWoodDoor("soulwood_boards_door", true);
+    public static final RegistryObject<Block> SOULWOOD_BOARDS_TRAPDOOR = registerWoodTrapdoor("soulwood_boards_trapdoor", true);
+    public static final RegistryObject<Block> BOLTED_SOULWOOD_DOOR = registerWoodDoor("bolted_soulwood_door", true);
+    public static final RegistryObject<Block> BOLTED_SOULWOOD_TRAPDOOR = registerWoodTrapdoor("bolted_soulwood_trapdoor", true);
+    public static final RegistryObject<Block> BOLTED_SOULWOOD_BOARDS_DOOR = registerWoodDoor("bolted_soulwood_boards_door", true);
+    public static final RegistryObject<Block> BOLTED_SOULWOOD_BOARDS_TRAPDOOR = registerWoodTrapdoor("bolted_soulwood_boards_trapdoor", true);
+
+    private static RegistryObject<Block> registerWoodDoor(String name, boolean soulwood) {
+        return BLOCKS.register(name, () -> new DoorBlock(
+                BlockBehaviour.Properties.of()
+                        .mapColor(soulwood ? MapColor.TERRACOTTA_PURPLE : MapColor.TERRACOTTA_BROWN)
+                        .instrument(NoteBlockInstrument.BASS)
+                        .strength(3.0F)
+                        .noOcclusion()
+                        .pushReaction(PushReaction.DESTROY)
+                        .sound(soulwood ? SoundRegistry.SOULWOOD : SoundRegistry.RUNEWOOD),
+                BlockSetType.OAK));
+    }
+
+    private static RegistryObject<Block> registerWoodTrapdoor(String name, boolean soulwood) {
+        return BLOCKS.register(name, () -> new TrapDoorBlock(
+                BlockBehaviour.Properties.of()
+                        .mapColor(soulwood ? MapColor.TERRACOTTA_PURPLE : MapColor.TERRACOTTA_BROWN)
+                        .instrument(NoteBlockInstrument.BASS)
+                        .strength(3.0F)
+                        .noOcclusion()
+                        .sound(soulwood ? SoundRegistry.SOULWOOD : SoundRegistry.RUNEWOOD),
+                BlockSetType.OAK));
+    }
+
+    private static LodestoneBlockProperties woodDisplayProperties(boolean soulwood) {
+        return new LodestoneBlockProperties()
+                .mapColor(soulwood ? MapColor.TERRACOTTA_PURPLE : MapColor.TERRACOTTA_BROWN)
+                .instrument(NoteBlockInstrument.BASS)
+                .strength(2.0F, 12.0F)
+                .noOcclusion()
+                .setCutoutRenderType()
+                .sound(soulwood ? SoundRegistry.SOULWOOD : SoundRegistry.RUNEWOOD)
+                .needsAxe();
+    }
 
     private static RegistryObject<Block> registerTerracotta(String name, MapColor color) {
         return BLOCKS.register(name, () -> new VarnishedTerracottaBlock(BlockBehaviour.Properties.of()

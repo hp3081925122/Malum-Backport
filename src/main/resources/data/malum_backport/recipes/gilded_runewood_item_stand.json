@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "malum:runewood_item_stand"
+    },
+    "Y": {
+      "item": "malum:hallowed_gold_nugget"
+    }
+  },
+  "pattern": [
+    "YXY"
+  ],
+  "result": {
+    "item": "malum_backport:gilded_runewood_item_stand",
+    "count": 1
+  },
+  "show_notification": true
+}

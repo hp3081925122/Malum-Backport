@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "tag": "forge:string"
+    },
+    "Y": {
+      "item": "malum_backport:soulwoven_silk"
+    }
+  },
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "result": {
+    "item": "malum_backport:soulwoven_pouch",
+    "count": 1
+  },
+  "show_notification": true
+}

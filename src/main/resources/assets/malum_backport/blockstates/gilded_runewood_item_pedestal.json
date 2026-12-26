@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "malum_backport:block/gilded_runewood_item_pedestal"
+    }
+  }
+}

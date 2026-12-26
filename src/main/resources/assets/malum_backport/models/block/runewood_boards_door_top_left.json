@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "malum_backport:block/runewood/runewood_boards_door_bottom",
+    "top": "malum_backport:block/runewood/runewood_boards_door_top"
+  }
+}

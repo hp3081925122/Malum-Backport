@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": [
+      {
+        "item": "malum:soulwood_boards"
+      },
+      {
+        "item": "malum:vertical_soulwood_boards"
+      }
+    ]
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "item": "malum_backport:soulwood_boards_door",
+    "count": 3
+  },
+  "show_notification": true
+}

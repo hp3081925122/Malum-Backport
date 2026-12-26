@@ -18,6 +18,8 @@
     "malum_backport:wavemaker",
     "malum_backport:wavebreaker",
     "malum_backport:gust_igniter",
-    "malum_backport:wind_tunnel"
+    "malum_backport:wind_tunnel",
+    "malum_backport:arcana_pylon",
+    "malum_backport:arcana_pylon_component"
   ]
 }

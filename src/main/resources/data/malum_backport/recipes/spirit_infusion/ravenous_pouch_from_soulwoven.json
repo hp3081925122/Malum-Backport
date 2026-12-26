@@ -1,0 +1,34 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum_backport:soulwoven_pouch",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "malum:rotting_essence",
+      "count": 12
+    },
+    {
+      "item": "malum:grim_talc",
+      "count": 8
+    }
+  ],
+  "output": {
+    "item": "malum_backport:ravenous_pouch"
+  },
+  "spirits": [
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "sacred",
+      "count": 8
+    },
+    {
+      "type": "wicked",
+      "count": 8
+    }
+  ]
+}

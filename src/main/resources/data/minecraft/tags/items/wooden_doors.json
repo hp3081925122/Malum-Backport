@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:runewood_boards_door",
+    "malum_backport:bolted_runewood_door",
+    "malum_backport:bolted_runewood_boards_door",
+    "malum_backport:soulwood_boards_door",
+    "malum_backport:bolted_soulwood_door",
+    "malum_backport:bolted_soulwood_boards_door"
+  ]
+}

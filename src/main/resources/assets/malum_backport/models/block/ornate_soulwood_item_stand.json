@@ -1,0 +1,6 @@
+{
+  "parent": "malum_backport:block/templates/template_item_stand_decorated",
+  "textures": {
+    "stand": "malum_backport:block/soulwood/soulwood_item_stand_ornate"
+  }
+}

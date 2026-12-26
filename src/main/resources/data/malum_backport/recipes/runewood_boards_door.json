@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": [
+      {
+        "item": "malum:runewood_boards"
+      },
+      {
+        "item": "malum:vertical_runewood_boards"
+      }
+    ]
+  },
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "result": {
+    "item": "malum_backport:runewood_boards_door",
+    "count": 3
+  },
+  "show_notification": true
+}

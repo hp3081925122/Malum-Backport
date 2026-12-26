@@ -9,6 +9,8 @@ import com.hp.malumbackport.content.waveform.WaveChargerBlockEntity;
 import com.hp.malumbackport.content.waveform.WaveMakerBlockEntity;
 import com.hp.malumbackport.content.waveform.WaveformTotemBaseBlockEntity;
 import com.hp.malumbackport.content.waveform.WindTunnelBlockEntity;
+import com.hp.malumbackport.content.world.ArcanaPylonBlockEntity;
+import com.hp.malumbackport.content.world.BackportStorageBlockEntities;
 import com.hp.malumbackport.content.world.SoulwovenBannerBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraftforge.registries.DeferredRegister;
@@ -65,4 +67,21 @@ public class ModBlockEntities {
                     () -> BlockEntityType.Builder.of(
                             (pos, state) -> new SoulwovenBannerBlockEntity(ModBlockEntities.SOULWOVEN_BANNER.get(), pos, state),
                             ModBlocks.SOULWOVEN_BANNER.get()).build(null));
+
+    // 方案 B：奥术塔尖、镀金/华丽物品底座与展示架
+    public static final RegistryObject<BlockEntityType<ArcanaPylonBlockEntity>> ARCANA_PYLON =
+            BLOCK_ENTITIES.register("arcana_pylon",
+                    () -> BlockEntityType.Builder.of(ArcanaPylonBlockEntity::new, ModBlocks.ARCANA_PYLON.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<BackportStorageBlockEntities.Pedestal>> BACKPORT_ITEM_PEDESTAL =
+            BLOCK_ENTITIES.register("backport_item_pedestal",
+                    () -> BlockEntityType.Builder.of(BackportStorageBlockEntities.Pedestal::new,
+                            ModBlocks.GILDED_RUNEWOOD_ITEM_PEDESTAL.get(),
+                            ModBlocks.ORNATE_SOULWOOD_ITEM_PEDESTAL.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<BackportStorageBlockEntities.Stand>> BACKPORT_ITEM_STAND =
+            BLOCK_ENTITIES.register("backport_item_stand",
+                    () -> BlockEntityType.Builder.of(BackportStorageBlockEntities.Stand::new,
+                            ModBlocks.GILDED_RUNEWOOD_ITEM_STAND.get(),
+                            ModBlocks.ORNATE_SOULWOOD_ITEM_STAND.get()).build(null));
 }
