@@ -2,29 +2,33 @@ package com.hp.malumbackport.client.codex;
 
 import com.hp.malumbackport.MalumBackport;
 import com.hp.malumbackport.core.system.GeasEffectType;
-import com.sammy.malum.client.screen.codex.ArcanaCodexHelper;
 import com.sammy.malum.client.screen.codex.pages.BookPage;
 import com.sammy.malum.client.screen.codex.screens.EntryScreen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.resources.language.I18n;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.item.ItemStack;
 
 import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 魔典誓约详情页（对应 1.8.2 GeasInfoPage）：展示誓约图标、标题及全部正负面效果条目。
+ * 魔典誓约详情页（完整复刻 1.8.2 GeasInfoPage）：
+ * 上半深黑框以湛蓝柔光展示誓约详述与正面增益（.pros），
+ * 下半深黑框以绯红柔光展示誓约代价与负面效果（.cons）。
  */
 public class GeasInfoPage extends BookPage {
 
+    private static final int PROS_MAIN_RGB = 0x8CD0FF;
+    private static final int PROS_GLOW_RGB = 0x2B62B8;
+    private static final int CONS_MAIN_RGB = 0xFF8899;
+    private static final int CONS_GLOW_RGB = 0xA8243E;
+
     private final GeasEffectType geasType;
-    private final ItemStack displayStack;
 
     public GeasInfoPage(GeasEffectType geasType) {
         super(MalumBackport.id("textures/gui/book/pages/geas_info_page.png"));
         this.geasType = geasType;
-        this.displayStack = geasType != null ? geasType.createDefaultStack() : ItemStack.EMPTY;
     }
 
     @Override
@@ -37,18 +41,37 @@ public class GeasInfoPage extends BookPage {
         if (geasType == null) {
             return;
         }
-        Component title = geasType.getDisplayName();
-        int titleWidth = Minecraft.getInstance().font.width(title);
-        ArcanaCodexHelper.renderText(guiGraphics, title, left + 71 - titleWidth / 2, top + 10);
+        String prosText = resolveText(geasType.getDetailedPros(), true);
+        String consText = resolveText(geasType.getDetailedCons(), false);
 
-        ArcanaCodexHelper.renderItem(screen, guiGraphics, displayStack, left + 63, top + 34, mouseX, mouseY);
+        // geas_info_page.png（142x172）上半黑框内部 x=12..129, y=7..74；下半黑框内部 x=12..129, y=97..164
+        CodexTextRenderer.renderScaledBoxText(guiGraphics, prosText,
+                left + 15, top + 10, 112, 61, 0.82f, PROS_MAIN_RGB, PROS_GLOW_RGB);
+        CodexTextRenderer.renderScaledBoxText(guiGraphics, consText,
+                left + 15, top + 100, 112, 61, 0.82f, CONS_MAIN_RGB, CONS_GLOW_RGB);
+    }
 
+    /**
+     * 优先读取 .pros / .cons 详述键；若缺失则自动从誓约效果 Tooltip 拆分正/负面回退展示。
+     */
+    private String resolveText(String langKey, boolean positive) {
+        if (I18n.exists(langKey)) {
+            return I18n.get(langKey);
+        }
         List<Component> lines = new ArrayList<>();
         geasType.getDummyEffect().addTooltipComponents(Minecraft.getInstance().player, lines::add);
-        int y = top + 66;
+        StringBuilder sb = new StringBuilder();
         for (Component line : lines) {
-            ArcanaCodexHelper.renderWrappingText(guiGraphics, line.getString(), left + 8, y, 128);
-            y += 22;
+            String raw = line.getString().trim();
+            boolean isPos = raw.startsWith("+");
+            boolean isNeg = raw.startsWith("-");
+            if ((positive && isPos) || (!positive && isNeg)) {
+                if (!sb.isEmpty()) {
+                    sb.append('\n');
+                }
+                sb.append(raw);
+            }
         }
+        return sb.toString();
     }
 }

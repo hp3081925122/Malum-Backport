@@ -1,10 +1,7 @@
 package com.hp.malumbackport.network;
 
-import com.hp.malumbackport.capability.ModCapabilities;
-import net.minecraft.client.Minecraft;
+import com.hp.malumbackport.client.ClientPacketHandlers;
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.network.NetworkEvent;
@@ -37,19 +34,8 @@ public class SyncAvariceMarkPacket {
     }
 
     public static void handle(SyncAvariceMarkPacket msg, Supplier<NetworkEvent.Context> ctx) {
-        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> handleClient(msg)));
+        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                ClientPacketHandlers.handleSyncAvariceMark(msg.entityId, msg.marked, msg.carriedAvarice)));
         ctx.get().setPacketHandled(true);
-    }
-
-    private static void handleClient(SyncAvariceMarkPacket msg) {
-        Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null) {
-            return;
-        }
-        Entity entity = mc.level.getEntity(msg.entityId);
-        if (entity instanceof ItemEntity itemEntity) {
-            ModCapabilities.getAvariceMark(itemEntity).ifPresent(cap ->
-                    cap.applyClientSync(msg.marked, msg.carriedAvarice));
-        }
     }
 }

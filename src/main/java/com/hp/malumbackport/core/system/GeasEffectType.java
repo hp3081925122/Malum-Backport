@@ -108,6 +108,14 @@ public class GeasEffectType {
         return id.getNamespace() + ".gui.geas." + id.getPath();
     }
 
+    public String getDetailedPros() {
+        return getLangKey() + ".pros";
+    }
+
+    public String getDetailedCons() {
+        return getLangKey() + ".cons";
+    }
+
     public Component getDisplayName() {
         return Component.translatable(getLangKey()).withStyle(getTextColor());
     }

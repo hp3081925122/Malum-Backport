@@ -18,6 +18,7 @@ import com.hp.malumbackport.content.waveform.WaveformTotemBaseBlockEntity;
 import com.hp.malumbackport.content.waveform.WindTunnelBlock;
 import com.hp.malumbackport.content.waveform.WindTunnelBlockEntity;
 import com.hp.malumbackport.content.world.ArcanaPylonBlock;
+import com.hp.malumbackport.content.world.BackportItemStandBlock;
 import com.hp.malumbackport.content.world.BackportStorageBlockEntities;
 import com.hp.malumbackport.content.world.BlightCoverageBlock;
 import com.hp.malumbackport.content.world.BlightPlantBlock;
@@ -28,7 +29,6 @@ import com.hp.malumbackport.content.world.StrangeCrystalBlock;
 import com.hp.malumbackport.content.world.StrangeRootBlock;
 import com.hp.malumbackport.content.world.VarnishedTerracottaBlock;
 import com.sammy.malum.common.block.storage.pedestal.WoodItemPedestalBlock;
-import com.sammy.malum.common.block.storage.stand.ItemStandBlock;
 import com.sammy.malum.registry.common.SoundRegistry;
 import com.sammy.malum.registry.common.block.BlockRegistry;
 import net.minecraft.world.level.block.Block;
@@ -183,13 +183,13 @@ public class ModBlocks {
             () -> new WoodItemPedestalBlock<BackportStorageBlockEntities.Pedestal>(woodDisplayProperties(false))
                     .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_PEDESTAL));
     public static final RegistryObject<Block> GILDED_RUNEWOOD_ITEM_STAND = BLOCKS.register("gilded_runewood_item_stand",
-            () -> new ItemStandBlock<BackportStorageBlockEntities.Stand>(woodDisplayProperties(false))
+            () -> new BackportItemStandBlock(woodDisplayProperties(false))
                     .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_STAND));
     public static final RegistryObject<Block> ORNATE_SOULWOOD_ITEM_PEDESTAL = BLOCKS.register("ornate_soulwood_item_pedestal",
             () -> new WoodItemPedestalBlock<BackportStorageBlockEntities.Pedestal>(woodDisplayProperties(true))
                     .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_PEDESTAL));
     public static final RegistryObject<Block> ORNATE_SOULWOOD_ITEM_STAND = BLOCKS.register("ornate_soulwood_item_stand",
-            () -> new ItemStandBlock<BackportStorageBlockEntities.Stand>(woodDisplayProperties(true))
+            () -> new BackportItemStandBlock(woodDisplayProperties(true))
                     .setBlockEntity(ModBlockEntities.BACKPORT_ITEM_STAND));
 
     public static final RegistryObject<Block> RUNEWOOD_BOARDS_DOOR = registerWoodDoor("runewood_boards_door", false);

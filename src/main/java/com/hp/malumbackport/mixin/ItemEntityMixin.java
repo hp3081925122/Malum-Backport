@@ -6,6 +6,8 @@ import com.hp.malumbackport.core.system.AvariceHandler;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.fml.DistExecutor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
@@ -52,7 +54,8 @@ public abstract class ItemEntityMixin {
         if (self.level().isClientSide) {
             ModCapabilities.getAvariceMark(self).ifPresent(cap -> {
                 if (cap.hasAvariceMark()) {
-                    BackportVfxHandler.spawnAvariceItemParticle(self.level(), self.position());
+                    DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                            BackportVfxHandler.spawnAvariceItemParticle(self.level(), self.position()));
                 }
             });
         }

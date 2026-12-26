@@ -1,9 +1,7 @@
 package com.hp.malumbackport.network;
 
-import com.hp.malumbackport.capability.ModCapabilities;
-import net.minecraft.client.Minecraft;
+import com.hp.malumbackport.client.ClientPacketHandlers;
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraft.world.entity.Entity;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.network.NetworkEvent;
@@ -61,19 +59,9 @@ public class SyncWindTunnelPacket {
     }
 
     public static void handle(SyncWindTunnelPacket msg, Supplier<NetworkEvent.Context> ctx) {
-        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> handleClient(msg)));
+        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                ClientPacketHandlers.handleSyncWindTunnel(
+                        msg.entityId, msg.activeTime, msg.directionOrdinal, msg.strength, msg.modified, msg.cx, msg.cy, msg.cz)));
         ctx.get().setPacketHandled(true);
-    }
-
-    private static void handleClient(SyncWindTunnelPacket msg) {
-        Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null) {
-            return;
-        }
-        Entity entity = mc.level.getEntity(msg.entityId);
-        if (entity != null) {
-            ModCapabilities.getWindTunnel(entity).ifPresent(cap ->
-                    cap.applyClientSync(msg.activeTime, msg.directionOrdinal, msg.strength, msg.modified, msg.cx, msg.cy, msg.cz));
-        }
     }
 }

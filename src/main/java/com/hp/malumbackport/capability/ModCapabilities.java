@@ -12,7 +12,6 @@ import net.minecraftforge.common.capabilities.Capability;
 import net.minecraftforge.common.capabilities.CapabilityManager;
 import net.minecraftforge.common.capabilities.CapabilityToken;
 import net.minecraftforge.common.capabilities.ICapabilitySerializable;
-import net.minecraftforge.common.capabilities.RegisterCapabilitiesEvent;
 import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.event.AttachCapabilitiesEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
@@ -35,13 +34,6 @@ public class ModCapabilities {
     public static final ResourceLocation MALIGNANT_INFLUENCE_ID = MalumBackport.id("malignant_influence");
     public static final ResourceLocation AVARICE_MARK_ID = MalumBackport.id("avarice_mark");
     public static final ResourceLocation WIND_TUNNEL_ID = MalumBackport.id("wind_tunnel");
-
-    public static void onRegisterCapabilities(RegisterCapabilitiesEvent event) {
-        event.register(GeasSoulCapability.class);
-        event.register(MalignantInfluenceCapability.class);
-        event.register(AvariceMarkCapability.class);
-        event.register(WindTunnelCapability.class);
-    }
 
     public static void onAttachEntityCapabilities(AttachCapabilitiesEvent<Entity> event) {
         Entity entity = event.getObject();

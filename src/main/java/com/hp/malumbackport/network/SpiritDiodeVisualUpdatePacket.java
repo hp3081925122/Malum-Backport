@@ -1,10 +1,8 @@
 package com.hp.malumbackport.network;
 
-import com.hp.malumbackport.core.system.WaveformNetInterfaces;
-import net.minecraft.client.Minecraft;
+import com.hp.malumbackport.client.ClientPacketHandlers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.network.NetworkEvent;
@@ -40,18 +38,8 @@ public class SpiritDiodeVisualUpdatePacket {
     }
 
     public static void handle(SpiritDiodeVisualUpdatePacket msg, Supplier<NetworkEvent.Context> ctx) {
-        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> handleClient(msg)));
+        ctx.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                ClientPacketHandlers.handleSpiritDiodeVisual(msg.pos, msg.outputSignal, msg.cachedInputSignal, msg.visualStartTime)));
         ctx.get().setPacketHandled(true);
-    }
-
-    private static void handleClient(SpiritDiodeVisualUpdatePacket msg) {
-        Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null) {
-            return;
-        }
-        BlockEntity be = mc.level.getBlockEntity(msg.pos);
-        if (be instanceof WaveformNetInterfaces.ISpiritDiodeReceiver receiver) {
-            receiver.applyClientDiodeVisual(msg.outputSignal, msg.cachedInputSignal, msg.visualStartTime);
-        }
     }
 }

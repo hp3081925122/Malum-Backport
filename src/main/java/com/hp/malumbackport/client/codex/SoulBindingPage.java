@@ -11,7 +11,8 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.level.Level;
 
 /**
- * 魔典魂缚配方页（对应 1.8.2 SoulBindingPage）：展示魂缚火盆配方的主料、副料、精魂与结果誓约。
+ * 魔典魂缚配方页（完整复刻 1.8.2 SoulBindingPage 布局与精确槽位对齐）：
+ * 顶部横框居中显示誓约标题，上方深黑框镶嵌结果誓约图标，中下浅框放置主料，左右对称排列精魂与副料。
  */
 public class SoulBindingPage extends BookPage {
 
@@ -40,14 +41,21 @@ public class SoulBindingPage extends BookPage {
         if (recipe == null) {
             return;
         }
-        Runnable renderSpirits = ArcanaCodexHelper.renderBufferedComponents(screen, guiGraphics, recipe.spirits, left + 15, top + 59, mouseX, mouseY, true);
+        // 顶部居中标题
+        if (recipe.result != null) {
+            CodexTextRenderer.renderHeadline(guiGraphics, recipe.result.getDisplayName(), left, top);
+            // 上方深黑方框（142x172 中 x=61..80, y=36..55）精确居中嵌入誓约结果图标
+            ArcanaCodexHelper.renderItem(screen, guiGraphics, recipe.result.createDefaultStack(), left + 63, top + 38, mouseX, mouseY);
+        }
+
+        // 中下浅米色方框（x=61..80, y=85..104）精确居中放置主输入材料
+        ArcanaCodexHelper.renderComponent(screen, guiGraphics, recipe.input, left + 63, top + 87, mouseX, mouseY);
+
+        // 左右两侧对称排列精魂列（x=13..32）与附加材料列（x=109..128），垂直中心与主输入框对齐（y=95）
+        Runnable renderSpirits = ArcanaCodexHelper.renderBufferedComponents(screen, guiGraphics, recipe.spirits, left + 13, top + 85, mouseX, mouseY, true);
         if (!recipe.extraItems.isEmpty()) {
-            ArcanaCodexHelper.renderComponents(screen, guiGraphics, recipe.extraItems, left + 107, top + 59, mouseX, mouseY, true);
+            ArcanaCodexHelper.renderComponents(screen, guiGraphics, recipe.extraItems, left + 109, top + 85, mouseX, mouseY, true);
         }
         renderSpirits.run();
-        ArcanaCodexHelper.renderComponent(screen, guiGraphics, recipe.input, left + 63, top + 59, mouseX, mouseY);
-        if (recipe.result != null) {
-            ArcanaCodexHelper.renderItem(screen, guiGraphics, recipe.result.createDefaultStack(), left + 63, top + 126, mouseX, mouseY);
-        }
     }
 }

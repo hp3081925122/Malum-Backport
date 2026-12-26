@@ -29,6 +29,7 @@
     "malum.TouchOfDarknessHandlerMixin"
   ],
   "client": [
+    "client.ArcanaCodexHelperMixin",
     "client.ItemInHandLayerMixin",
     "client.ItemInHandRendererMixin"
   ],

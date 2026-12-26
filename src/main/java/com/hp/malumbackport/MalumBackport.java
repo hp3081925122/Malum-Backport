@@ -69,9 +69,8 @@ public class MalumBackport {
         ModGeasEffectTypes.init();
         SoulwovenBannerBlockEntity.setBlockEntityType(ModBlockEntities.SOULWOVEN_BANNER);
 
-        // 模组总线生命周期监听
+        // 模组总线生命周期监听（4 项 Capability 均已标注 @AutoRegisterCapability 自动注册）
         modBus.addListener(ModAttributes::onEntityAttributeModification);
-        modBus.addListener(ModCapabilities::onRegisterCapabilities);
         modBus.addListener(this::onCommonSetup);
 
         // 主事件总线：能力附加/同步/克隆
