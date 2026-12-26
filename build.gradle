@@ -141,3 +141,8 @@ publishing {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
+
+// 显式追踪 Mixin refmap 产物，防止跨客户端/服务端增量构建跳过 compileJava 导致正式 JAR 漏打 refmap
+tasks.named('compileJava', JavaCompile).configure {
+    outputs.file(layout.buildDirectory.file("tmp/compileJava/compileJava-refmap.json"))
+}
