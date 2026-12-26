@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X",
+    "Y",
+    "Y"
+  ],
+  "key": {
+    "X": {
+      "tag": "malum:runewood_planks"
+    },
+    "Y": {
+      "item": "malum_backport:soulwoven_silk"
+    }
+  },
+  "result": {
+    "item": "malum_backport:soulwoven_banner",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "tag": "minecraft:wool",
+    "count": 2
+  },
+  "extra_items": [
+    {
+      "tag": "forge:strings",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:soulwoven_silk",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 3
+    },
+    {
+      "type": "earthen",
+      "count": 3
+    }
+  ]
+}

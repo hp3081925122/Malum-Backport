@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "banner_type=hanging_x": {
+      "model": "malum_backport:block/soulwoven_banner",
+      "y": 90
+    },
+    "banner_type=hanging_z": {
+      "model": "malum_backport:block/soulwoven_banner",
+      "y": 180
+    },
+    "banner_type=mounted_east": {
+      "model": "malum_backport:block/soulwoven_banner_directional",
+      "y": 270
+    },
+    "banner_type=mounted_north": {
+      "model": "malum_backport:block/soulwoven_banner_directional",
+      "y": 180
+    },
+    "banner_type=mounted_south": {
+      "model": "malum_backport:block/soulwoven_banner_directional"
+    },
+    "banner_type=mounted_west": {
+      "model": "malum_backport:block/soulwoven_banner_directional",
+      "y": 90
+    }
+  }
+}

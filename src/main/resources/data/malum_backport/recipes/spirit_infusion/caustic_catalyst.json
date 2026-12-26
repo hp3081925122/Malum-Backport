@@ -1,0 +1,31 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:alchemical_calx",
+    "count": 6
+  },
+  "extra_items": [
+    {
+      "item": "malum:blazing_quartz",
+      "count": 8
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "count": 8
+    }
+  ],
+  "output": {
+    "item": "malum_backport:caustic_catalyst",
+    "count": 1
+  },
+  "spirits": [
+    {
+      "type": "aqueous",
+      "count": 16
+    },
+    {
+      "type": "infernal",
+      "count": 16
+    }
+  ]
+}

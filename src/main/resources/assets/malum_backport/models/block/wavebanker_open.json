@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "malum_backport:block/waveform_artifice/runewood_frame_bottom",
+    "east": "malum_backport:block/waveform_artifice/runewood_frame_locked",
+    "north": "malum_backport:block/waveform_artifice/wavebanker_output",
+    "particle": "malum_backport:block/waveform_artifice/wavebanker_output",
+    "south": "malum_backport:block/waveform_artifice/runewood_frame_input",
+    "up": "malum_backport:block/waveform_artifice/runewood_frame_top_open",
+    "west": "malum_backport:block/waveform_artifice/runewood_frame_locked"
+  }
+}

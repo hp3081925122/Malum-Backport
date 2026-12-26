@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "malum_backport:block/large_strange_crystal_lower"
+    },
+    "half=upper": {
+      "model": "malum_backport:block/large_strange_crystal_upper"
+    }
+  }
+}

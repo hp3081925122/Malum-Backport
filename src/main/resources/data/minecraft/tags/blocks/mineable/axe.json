@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:waveform_runewood_totem_base",
+    "malum_backport:waveform_soulwood_totem_base",
+    "malum_backport:soulwoven_banner"
+  ]
+}

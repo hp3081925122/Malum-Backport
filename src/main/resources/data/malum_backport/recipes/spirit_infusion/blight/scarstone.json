@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "minecraft:deepslate",
+    "count": 8
+  },
+  "extra_items": [
+    {
+      "item": "malum:blighted_earth",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:scarstone",
+    "count": 8
+  },
+  "spirits": [
+    {
+      "type": "earthen",
+      "count": 2
+    },
+    {
+      "type": "eldritch",
+      "count": 2
+    }
+  ]
+}

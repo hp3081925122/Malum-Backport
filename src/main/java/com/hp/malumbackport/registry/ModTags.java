@@ -34,6 +34,8 @@ public class ModTags {
         public static final TagKey<Item> SOULWOVEN_POUCH_EFFICIENT = tag("soulwoven_pouch_efficient");
         public static final TagKey<Item> SOULWOVEN_POUCH_AUTOCOLLECT = tag("soulwoven_pouch_autocollect");
         public static final TagKey<Item> COUNTS_AS_EMPTY_HAND = tag("counts_as_empty_hand");
+        public static final TagKey<Item> REDSTONE_TOOL = tag("redstone_tool");
+        public static final TagKey<Item> ARTIFICE_TOOL = tag("artifice_tool");
 
         private static TagKey<Item> tag(String name) {
             return TagKey.create(Registries.ITEM, MalumBackport.id(name));
@@ -42,6 +44,11 @@ public class ModTags {
 
     public static class Blocks {
         public static final TagKey<Block> SUNDERING_ANCHOR_KNIFE_MINEABLE = tag("sundering_anchor_please_be_a_knife");
+        public static final TagKey<Block> BLIGHT_PLACEABLE_ON = tag("blight_placeable_on");
+        public static final TagKey<Block> BLIGHT_REPLACEABLE = tag("blight_replaceable");
+        public static final TagKey<Block> BLIGHT_REMOVABLE = tag("blight_removable");
+        public static final TagKey<Block> BLIGHT = tag("blight");
+        public static final TagKey<Block> BLIGHTED_PLANTS = tag("blighted_plants");
 
         private static TagKey<Block> tag(String name) {
             return TagKey.create(Registries.BLOCK, MalumBackport.id(name));

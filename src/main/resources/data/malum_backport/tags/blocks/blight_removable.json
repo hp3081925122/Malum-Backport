@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:flowers",
+    "#minecraft:replaceable"
+  ],
+  "remove": [
+    "#malum_backport:blighted_plants",
+    "malum:clinging_blight"
+  ]
+}

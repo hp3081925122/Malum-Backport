@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "malum_backport:block/waveform_artifice/wind_tunnel_bottom",
+    "particle": "malum_backport:block/waveform_artifice/wind_tunnel",
+    "side": "malum_backport:block/waveform_artifice/wind_tunnel_side",
+    "top": "malum_backport:block/waveform_artifice/wind_tunnel"
+  }
+}

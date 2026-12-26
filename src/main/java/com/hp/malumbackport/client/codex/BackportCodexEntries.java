@@ -1,5 +1,6 @@
 package com.hp.malumbackport.client.codex;
 
+import com.hp.malumbackport.content.world.SoulwovenBannerBlockItem;
 import com.hp.malumbackport.core.system.GeasEffectType;
 import com.hp.malumbackport.registry.ModGeasEffectTypes;
 import com.hp.malumbackport.registry.ModItems;
@@ -7,6 +8,7 @@ import com.sammy.malum.client.screen.codex.BookEntry;
 import com.sammy.malum.client.screen.codex.BookWidgetStyle;
 import com.sammy.malum.client.screen.codex.PlacedBookEntry;
 import com.sammy.malum.client.screen.codex.PlacedBookEntryBuilder;
+import com.sammy.malum.client.screen.codex.pages.CyclingPage;
 import com.sammy.malum.client.screen.codex.pages.EntryReference;
 import com.sammy.malum.client.screen.codex.pages.EntrySelectorPage;
 import com.sammy.malum.client.screen.codex.pages.recipe.SpiritInfusionPage;
@@ -103,6 +105,92 @@ public class BackportCodexEntries {
                 .addPage(SpiritInfusionPage.fromOutput(ModItems.RING_OF_THE_HOWLING_MAELSTROM.get()))
                 .addPage(new HeadlineTextPage("malum_backport.ring_of_the_rising_edge", "malum_backport.ring_of_the_rising_edge.1"))
                 .addPage(SpiritInfusionPage.fromOutput(ModItems.RING_OF_THE_RISING_EDGE.get()))
+        );
+
+        // ======================== 二期魔典章节 ========================
+        // 波形红石与工匠之爪
+        add(entries, "basic_artifice", 11, 12, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.WAVECHARGER).setStyle(BookWidgetStyle.GILDED_RUNEWOOD))
+                .addPage(new HeadlineTextPage("basic_artifice", "basic_artifice.1"))
+                .addPage(new CyclingPage(
+                        SpiritInfusionPage.fromOutput(ModItems.WAVECHARGER.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.WAVEBANKER.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.WAVEMAKER.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.WAVEBREAKER.get())
+                ))
+                .addPage(new CyclingPage(
+                        SpiritInfusionPage.fromOutput(ModItems.WAVEFORM_RUNEWOOD_TOTEM_BASE.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.WAVEFORM_SOULWOOD_TOTEM_BASE.get())
+                ))
+                .addReference(new EntryReference(ModItems.ARTIFICERS_CLAW.get(),
+                        BookEntry.build("basic_artifice.artificers_claw")
+                                .addPage(new HeadlineTextPage("basic_artifice.artificers_claw", "basic_artifice.artificers_claw.1"))
+                                .addPage(SpiritInfusionPage.fromOutput(ModItems.ARTIFICERS_CLAW.get()))))
+        );
+
+        // 阵风点火器与风洞
+        add(entries, "windweaving", 13, 12, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.GUST_IGNITER).setStyle(BookWidgetStyle.RUNEWOOD))
+                .addPage(new HeadlineTextPage("windweaving", "windweaving.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.GUST_IGNITER.get()))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.WIND_TUNNEL.get()))
+        );
+
+        // 灵魂织锦丝绸与灵魂织锦旗帜
+        add(entries, "soulwoven_silk", 11, 14, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.SOULWOVEN_BANNER).setStyle(BookWidgetStyle.RUNEWOOD))
+                .addPage(new HeadlineTextPage("soulwoven_silk", "soulwoven_silk.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.SOULWOVEN_SILK.get()))
+                .addPage(new CraftingPage(
+                        ModItems.SOULWOVEN_BANNER.get(),
+                        net.minecraft.world.item.Items.AIR, ItemRegistry.RUNEWOOD_PLANKS.get(), net.minecraft.world.item.Items.AIR,
+                        net.minecraft.world.item.Items.AIR, ModItems.SOULWOVEN_SILK.get(), net.minecraft.world.item.Items.AIR,
+                        net.minecraft.world.item.Items.AIR, ModItems.SOULWOVEN_SILK.get(), net.minecraft.world.item.Items.AIR
+                ))
+        );
+
+        // 4 项新坩埚核心增幅
+        add(entries, "sympathy_drive", 13, 14, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.SYMPATHY_DRIVE).setStyle(BookWidgetStyle.GILDED_RUNEWOOD))
+                .addPage(new HeadlineTextPage("sympathy_drive", "sympathy_drive.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.SYMPATHY_DRIVE.get()))
+                .addPage(new HeadlineTextPage("caustic_catalyst", "caustic_catalyst.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.CAUSTIC_CATALYST.get()))
+                .addPage(new HeadlineTextPage("resonance_tuner", "resonance_tuner.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.RESONANCE_TUNER.get()))
+                .addPage(new HeadlineTextPage("suspicious_device", "suspicious_device.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.SUSPICIOUS_DEVICE.get()))
+        );
+
+        // 8 色精魂彩釉陶瓦
+        add(entries, "varnished_terracotta", 15, 11, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.ARCANE_VARNISHED_TERRACOTTA).setStyle(BookWidgetStyle.RUNEWOOD))
+                .addPage(new HeadlineTextPage("varnished_terracotta", "varnished_terracotta.1"))
+                .addPage(new CyclingPage(
+                        SpiritInfusionPage.fromOutput(ModItems.SACRED_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.WICKED_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.ARCANE_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.ELDRITCH_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.AERIAL_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.AQUEOUS_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.EARTHEN_VARNISHED_TERRACOTTA.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.INFERNAL_VARNISHED_TERRACOTTA.get())
+                ))
+        );
+
+        // 瘢石、奇异水晶与腐化植物
+        add(entries, "scarstone", 15, 13, b -> b
+                .configureWidget(w -> w.setIcon(ModItems.SCARSTONE).setStyle(BookWidgetStyle.SOULWOOD))
+                .addPage(new HeadlineTextPage("scarstone", "scarstone.1"))
+                .addPage(SpiritInfusionPage.fromOutput(ModItems.SCARSTONE.get()))
+                .addPage(new CyclingPage(
+                        SpiritInfusionPage.fromOutput(ModItems.STRANGE_CRYSTAL.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.LARGE_STRANGE_CRYSTAL.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.STRANGEROOT.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.BLIGHT.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.BLIGHTPEARL.get()),
+                        SpiritInfusionPage.fromOutput(ModItems.BLIGHTROOT.get())
+                ))
         );
     }
 

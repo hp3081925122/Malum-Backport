@@ -1,6 +1,23 @@
 {
   "replace": false,
   "values": [
-    "malum_backport:soulbinding_brazier"
+    "malum_backport:soulbinding_brazier",
+    "malum_backport:scarstone",
+    "malum_backport:strange_crystal",
+    "malum_backport:large_strange_crystal",
+    "malum_backport:sacred_varnished_terracotta",
+    "malum_backport:wicked_varnished_terracotta",
+    "malum_backport:arcane_varnished_terracotta",
+    "malum_backport:eldritch_varnished_terracotta",
+    "malum_backport:aerial_varnished_terracotta",
+    "malum_backport:aqueous_varnished_terracotta",
+    "malum_backport:earthen_varnished_terracotta",
+    "malum_backport:infernal_varnished_terracotta",
+    "malum_backport:wavecharger",
+    "malum_backport:wavebanker",
+    "malum_backport:wavemaker",
+    "malum_backport:wavebreaker",
+    "malum_backport:gust_igniter",
+    "malum_backport:wind_tunnel"
   ]
 }

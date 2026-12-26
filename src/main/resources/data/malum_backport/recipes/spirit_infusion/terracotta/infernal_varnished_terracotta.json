@@ -1,0 +1,23 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "minecraft:terracotta",
+    "count": 8
+  },
+  "extra_items": [
+    {
+      "item": "malum:alchemical_calx",
+      "count": 1
+    }
+  ],
+  "output": {
+    "item": "malum_backport:infernal_varnished_terracotta",
+    "count": 8
+  },
+  "spirits": [
+    {
+      "type": "infernal",
+      "count": 2
+    }
+  ]
+}

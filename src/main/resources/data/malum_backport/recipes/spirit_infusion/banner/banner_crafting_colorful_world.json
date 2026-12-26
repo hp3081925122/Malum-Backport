@@ -1,0 +1,32 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum_backport:soulwoven_banner",
+    "count": 1
+  },
+  "extra_items": [],
+  "output": {
+    "item": "malum_backport:soulwoven_banner",
+    "count": 1,
+    "nbt": "{Pattern:\"colorful_world\"}"
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 1
+    },
+    {
+      "type": "aqueous",
+      "count": 1
+    },
+    {
+      "type": "earthen",
+      "count": 1
+    },
+    {
+      "type": "infernal",
+      "count": 1
+    }
+  ],
+  "useNbtFromInput": false
+}

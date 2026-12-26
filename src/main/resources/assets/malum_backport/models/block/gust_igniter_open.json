@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "malum_backport:block/waveform_artifice/gust_igniter_bottom",
+    "particle": "malum_backport:block/waveform_artifice/gust_igniter",
+    "side": "malum_backport:block/waveform_artifice/gust_igniter_side_open",
+    "top": "malum_backport:block/waveform_artifice/gust_igniter_open"
+  }
+}

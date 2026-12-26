@@ -333,5 +333,340 @@
         "volume": 1.0
       }
     ]
+  },
+  "spirit_diode_break": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/break1",
+      "malum_backport:blocks/spirit_diode/break2",
+      "malum_backport:blocks/spirit_diode/break3",
+      "malum_backport:blocks/spirit_diode/break4"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_break"
+  },
+  "spirit_diode_place": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/place1",
+      "malum_backport:blocks/spirit_diode/place2",
+      "malum_backport:blocks/spirit_diode/place3",
+      "malum_backport:blocks/spirit_diode/place4"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_place"
+  },
+  "spirit_diode_step": {
+    "sounds": [
+      {
+        "name": "minecraft:block.copper.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_step"
+  },
+  "spirit_diode_hit": {
+    "sounds": [
+      {
+        "name": "minecraft:block.copper.hit",
+        "type": "event"
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_hit"
+  },
+  "spirit_diode_fall": {
+    "sounds": [
+      {
+        "name": "minecraft:block.copper.fall",
+        "type": "event"
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_fall"
+  },
+  "spirit_diode_open": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/waveform_open1",
+      "malum_backport:blocks/spirit_diode/waveform_open2",
+      "malum_backport:blocks/spirit_diode/waveform_open3",
+      "malum_backport:blocks/spirit_diode/waveform_open4"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_open"
+  },
+  "spirit_diode_close": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/waveform_close1",
+      "malum_backport:blocks/spirit_diode/waveform_close2",
+      "malum_backport:blocks/spirit_diode/waveform_close3",
+      "malum_backport:blocks/spirit_diode/waveform_close4"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_close"
+  },
+  "spirit_diode_ticks": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/waveform_tick1",
+      "malum_backport:blocks/spirit_diode/waveform_tick2",
+      "malum_backport:blocks/spirit_diode/waveform_tick3",
+      "malum_backport:blocks/spirit_diode/waveform_tick4",
+      "malum_backport:blocks/spirit_diode/waveform_tick5",
+      "malum_backport:blocks/spirit_diode/waveform_tick6",
+      "malum_backport:blocks/spirit_diode/waveform_tick7",
+      "malum_backport:blocks/spirit_diode/waveform_tick8"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_ticks"
+  },
+  "spirit_diode_ticks_ferociously": {
+    "sounds": [
+      "malum_backport:blocks/spirit_diode/waveform_long_tick1",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick2",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick3",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick4",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick5",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick6",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick7",
+      "malum_backport:blocks/spirit_diode/waveform_long_tick8"
+    ],
+    "subtitle": "malum_backport.subtitle.spirit_diode_ticks_ferociously"
+  },
+  "wavecharger_charges": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 1.2,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavecharger_charges"
+  },
+  "wavecharger_releases": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 0.8,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavecharger_releases"
+  },
+  "wavebanker_stores": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 1.2,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavebanker_stores"
+  },
+  "wavebanker_releases": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 0.8,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavebanker_releases"
+  },
+  "wavebreaker_stores": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 1.2,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavebreaker_stores"
+  },
+  "wavebreaker_releases": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 0.8,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavebreaker_releases"
+  },
+  "wavemaker_pulses": {
+    "sounds": [
+      {
+        "name": "malum_backport:blocks/spirit_diode/waveform_pulse",
+        "pitch": 1.4,
+        "volume": 0.2
+      }
+    ],
+    "subtitle": "malum_backport.subtitle.wavemaker_pulses"
+  },
+  "suspicious_device_detonates": {
+    "sounds": [
+      "malum_backport:curiosities/augments/device_detonate1",
+      "malum_backport:curiosities/augments/device_detonate2",
+      "malum_backport:curiosities/augments/device_detonate3"
+    ],
+    "subtitle": "malum_backport.subtitle.suspicious_device_detonates"
+  },
+  "suspicious_device_detonates_again": {
+    "sounds": [
+      "malum_backport:curiosities/augments/device_secondary_detonate1",
+      "malum_backport:curiosities/augments/device_secondary_detonate2",
+      "malum_backport:curiosities/augments/device_secondary_detonate3"
+    ],
+    "subtitle": "malum_backport.subtitle.suspicious_device_detonates_again"
+  },
+  "legalize_nuclear_bombs": {
+    "sounds": [
+      "malum_backport:curiosities/augments/legalize_nuclear_bombs"
+    ],
+    "subtitle": "malum_backport.subtitle.legalize_nuclear_bombs"
+  },
+  "scarstone_monument_forms": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/scarstone_propagation1",
+      "malum_backport:blocks/scarstone/scarstone_propagation2",
+      "malum_backport:blocks/scarstone/scarstone_propagation3",
+      "malum_backport:blocks/scarstone/scarstone_propagation4"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_monument_forms"
+  },
+  "scarstone_break": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/break1",
+      "malum_backport:blocks/scarstone/break2",
+      "malum_backport:blocks/scarstone/break3",
+      "malum_backport:blocks/scarstone/break4",
+      "malum_backport:blocks/scarstone/break5",
+      "malum_backport:blocks/scarstone/break6"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_break"
+  },
+  "scarstone_place": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/place1",
+      "malum_backport:blocks/scarstone/place2",
+      "malum_backport:blocks/scarstone/place3",
+      "malum_backport:blocks/scarstone/place4",
+      "malum_backport:blocks/scarstone/place5",
+      "malum_backport:blocks/scarstone/place6"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_place"
+  },
+  "scarstone_step": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/hit1",
+      "malum_backport:blocks/scarstone/hit2",
+      "malum_backport:blocks/scarstone/hit3",
+      "malum_backport:blocks/scarstone/hit4",
+      "malum_backport:blocks/scarstone/hit5",
+      "malum_backport:blocks/scarstone/hit6"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_step"
+  },
+  "scarstone_hit": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/hit1",
+      "malum_backport:blocks/scarstone/hit2",
+      "malum_backport:blocks/scarstone/hit3",
+      "malum_backport:blocks/scarstone/hit4",
+      "malum_backport:blocks/scarstone/hit5",
+      "malum_backport:blocks/scarstone/hit6"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_hit"
+  },
+  "scarstone_fall": {
+    "sounds": [
+      "malum_backport:blocks/scarstone/hit1",
+      "malum_backport:blocks/scarstone/hit2",
+      "malum_backport:blocks/scarstone/hit3",
+      "malum_backport:blocks/scarstone/hit4",
+      "malum_backport:blocks/scarstone/hit5",
+      "malum_backport:blocks/scarstone/hit6"
+    ],
+    "subtitle": "malum_backport.subtitle.scarstone_fall"
+  },
+  "strange_crystal_break": {
+    "sounds": [
+      "malum_backport:blocks/strange_crystal/break1",
+      "malum_backport:blocks/strange_crystal/break2",
+      "malum_backport:blocks/strange_crystal/break3",
+      "malum_backport:blocks/strange_crystal/break4"
+    ],
+    "subtitle": "malum_backport.subtitle.strange_crystal_break"
+  },
+  "strange_crystal_place": {
+    "sounds": [
+      "malum_backport:blocks/strange_crystal/place1",
+      "malum_backport:blocks/strange_crystal/place2",
+      "malum_backport:blocks/strange_crystal/place3",
+      "malum_backport:blocks/strange_crystal/place4"
+    ],
+    "subtitle": "malum_backport.subtitle.strange_crystal_place"
+  },
+  "strange_crystal_step": {
+    "sounds": [
+      "malum_backport:blocks/strange_crystal/hit1",
+      "malum_backport:blocks/strange_crystal/hit2",
+      "malum_backport:blocks/strange_crystal/hit3",
+      "malum_backport:blocks/strange_crystal/hit4"
+    ],
+    "subtitle": "malum_backport.subtitle.strange_crystal_step"
+  },
+  "strange_crystal_hit": {
+    "sounds": [
+      "malum_backport:blocks/strange_crystal/hit1",
+      "malum_backport:blocks/strange_crystal/hit2",
+      "malum_backport:blocks/strange_crystal/hit3",
+      "malum_backport:blocks/strange_crystal/hit4"
+    ],
+    "subtitle": "malum_backport.subtitle.strange_crystal_hit"
+  },
+  "strange_crystal_fall": {
+    "sounds": [
+      "malum_backport:blocks/strange_crystal/hit1",
+      "malum_backport:blocks/strange_crystal/hit2",
+      "malum_backport:blocks/strange_crystal/hit3",
+      "malum_backport:blocks/strange_crystal/hit4"
+    ],
+    "subtitle": "malum_backport.subtitle.strange_crystal_fall"
+  },
+  "varnished_terracotta_bricks_break": {
+    "sounds": [
+      "malum_backport:blocks/terracotta/break1",
+      "malum_backport:blocks/terracotta/break2",
+      "malum_backport:blocks/terracotta/break3",
+      "malum_backport:blocks/terracotta/break4"
+    ],
+    "subtitle": "malum_backport.subtitle.varnished_terracotta_bricks_break"
+  },
+  "varnished_terracotta_bricks_place": {
+    "sounds": [
+      "malum_backport:blocks/terracotta/break1",
+      "malum_backport:blocks/terracotta/break2",
+      "malum_backport:blocks/terracotta/break3",
+      "malum_backport:blocks/terracotta/break4"
+    ],
+    "subtitle": "malum_backport.subtitle.varnished_terracotta_bricks_place"
+  },
+  "varnished_terracotta_bricks_step": {
+    "sounds": [
+      "malum_backport:blocks/terracotta/step1",
+      "malum_backport:blocks/terracotta/step2",
+      "malum_backport:blocks/terracotta/step3",
+      "malum_backport:blocks/terracotta/step4"
+    ],
+    "subtitle": "malum_backport.subtitle.varnished_terracotta_bricks_step"
+  },
+  "varnished_terracotta_bricks_hit": {
+    "sounds": [
+      "malum_backport:blocks/terracotta/step1",
+      "malum_backport:blocks/terracotta/step2",
+      "malum_backport:blocks/terracotta/step3",
+      "malum_backport:blocks/terracotta/step4"
+    ],
+    "subtitle": "malum_backport.subtitle.varnished_terracotta_bricks_hit"
+  },
+  "varnished_terracotta_bricks_fall": {
+    "sounds": [
+      "malum_backport:blocks/terracotta/step1",
+      "malum_backport:blocks/terracotta/step2",
+      "malum_backport:blocks/terracotta/step3",
+      "malum_backport:blocks/terracotta/step4"
+    ],
+    "subtitle": "malum_backport.subtitle.varnished_terracotta_bricks_fall"
   }
 }

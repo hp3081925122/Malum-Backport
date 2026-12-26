@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum_backport:scarstone",
+    "count": 2
+  },
+  "extra_items": [
+    {
+      "item": "malum:blighted_gunk",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:strangeroot",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "earthen",
+      "count": 2
+    },
+    {
+      "type": "eldritch",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "malum_backport:scarstone",
+    "malum:blighted_earth",
+    "malum:blighted_soil",
+    "malum:mass_of_blighted_gunk"
+  ]
+}

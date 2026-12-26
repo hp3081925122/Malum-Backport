@@ -60,6 +60,51 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> MALIGNANT_AEGIS_DEPLETE = register("malignant_aegis_deplete");
     public static final RegistryObject<SoundEvent> WIND_BURST = register("wind_burst");
 
+    // 二期：波形二极管通用与方块音效（9 个）
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_BREAK = register("spirit_diode_break");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_PLACE = register("spirit_diode_place");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_STEP = register("spirit_diode_step");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_HIT = register("spirit_diode_hit");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_FALL = register("spirit_diode_fall");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_OPEN = register("spirit_diode_open");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_CLOSE = register("spirit_diode_close");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_TICKS = register("spirit_diode_ticks");
+    public static final RegistryObject<SoundEvent> SPIRIT_DIODE_TICKS_FEROCIOUSLY = register("spirit_diode_ticks_ferociously");
+
+    // 二期：波形元件动作音效（7 个）
+    public static final RegistryObject<SoundEvent> WAVECHARGER_CHARGES = register("wavecharger_charges");
+    public static final RegistryObject<SoundEvent> WAVECHARGER_RELEASES = register("wavecharger_releases");
+    public static final RegistryObject<SoundEvent> WAVEBANKER_STORES = register("wavebanker_stores");
+    public static final RegistryObject<SoundEvent> WAVEBANKER_RELEASES = register("wavebanker_releases");
+    public static final RegistryObject<SoundEvent> WAVEBREAKER_STORES = register("wavebreaker_stores");
+    public static final RegistryObject<SoundEvent> WAVEBREAKER_RELEASES = register("wavebreaker_releases");
+    public static final RegistryObject<SoundEvent> WAVEMAKER_PULSES = register("wavemaker_pulses");
+
+    // 二期：可疑装置音效（3 个）
+    public static final RegistryObject<SoundEvent> SUSPICIOUS_DEVICE_DETONATES = register("suspicious_device_detonates");
+    public static final RegistryObject<SoundEvent> SUSPICIOUS_DEVICE_DETONATES_AGAIN = register("suspicious_device_detonates_again");
+    public static final RegistryObject<SoundEvent> SWAG_MESSIAH = register("legalize_nuclear_bombs");
+
+    // 二期：瘢石与奇异水晶音效（11 个）
+    public static final RegistryObject<SoundEvent> SCARSTONE_PROPAGATION = register("scarstone_monument_forms");
+    public static final RegistryObject<SoundEvent> SCARSTONE_BREAK = register("scarstone_break");
+    public static final RegistryObject<SoundEvent> SCARSTONE_PLACE = register("scarstone_place");
+    public static final RegistryObject<SoundEvent> SCARSTONE_STEP = register("scarstone_step");
+    public static final RegistryObject<SoundEvent> SCARSTONE_HIT = register("scarstone_hit");
+    public static final RegistryObject<SoundEvent> SCARSTONE_FALL = register("scarstone_fall");
+    public static final RegistryObject<SoundEvent> STRANGE_CRYSTAL_BREAK = register("strange_crystal_break");
+    public static final RegistryObject<SoundEvent> STRANGE_CRYSTAL_PLACE = register("strange_crystal_place");
+    public static final RegistryObject<SoundEvent> STRANGE_CRYSTAL_STEP = register("strange_crystal_step");
+    public static final RegistryObject<SoundEvent> STRANGE_CRYSTAL_HIT = register("strange_crystal_hit");
+    public static final RegistryObject<SoundEvent> STRANGE_CRYSTAL_FALL = register("strange_crystal_fall");
+
+    // 二期：彩釉陶瓦音效（5 个）
+    public static final RegistryObject<SoundEvent> VARNISHED_TERRACOTTA_BREAK = register("varnished_terracotta_bricks_break");
+    public static final RegistryObject<SoundEvent> VARNISHED_TERRACOTTA_PLACE = register("varnished_terracotta_bricks_place");
+    public static final RegistryObject<SoundEvent> VARNISHED_TERRACOTTA_STEP = register("varnished_terracotta_bricks_step");
+    public static final RegistryObject<SoundEvent> VARNISHED_TERRACOTTA_HIT = register("varnished_terracotta_bricks_hit");
+    public static final RegistryObject<SoundEvent> VARNISHED_TERRACOTTA_FALL = register("varnished_terracotta_bricks_fall");
+
     private static RegistryObject<SoundEvent> register(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(MalumBackport.id(name)));
     }

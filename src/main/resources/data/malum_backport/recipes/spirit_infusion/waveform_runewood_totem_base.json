@@ -1,0 +1,55 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "minecraft:copper_block",
+    "count": 4
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:redstone",
+      "count": 8
+    },
+    {
+      "tag": "malum:runewood_planks",
+      "count": 6
+    },
+    {
+      "item": "malum:runewood_log",
+      "count": 4
+    },
+    {
+      "item": "malum:ether",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:waveform_runewood_totem_base",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 2
+    },
+    {
+      "type": "aqueous",
+      "count": 2
+    },
+    {
+      "type": "earthen",
+      "count": 2
+    },
+    {
+      "type": "infernal",
+      "count": 2
+    },
+    {
+      "type": "arcane",
+      "count": 2
+    },
+    {
+      "type": "eldritch",
+      "count": 2
+    }
+  ]
+}

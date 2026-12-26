@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "malum_backport:block/blight/scarstone/strangeroot"
+  }
+}

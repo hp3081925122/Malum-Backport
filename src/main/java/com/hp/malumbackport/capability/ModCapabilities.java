@@ -29,19 +29,24 @@ public class ModCapabilities {
     public static final Capability<GeasSoulCapability> GEAS_SOUL = CapabilityManager.get(new CapabilityToken<>() {});
     public static final Capability<MalignantInfluenceCapability> MALIGNANT_INFLUENCE = CapabilityManager.get(new CapabilityToken<>() {});
     public static final Capability<AvariceMarkCapability> AVARICE_MARK = CapabilityManager.get(new CapabilityToken<>() {});
+    public static final Capability<WindTunnelCapability> WIND_TUNNEL = CapabilityManager.get(new CapabilityToken<>() {});
 
     public static final ResourceLocation GEAS_SOUL_ID = MalumBackport.id("geas_soul");
     public static final ResourceLocation MALIGNANT_INFLUENCE_ID = MalumBackport.id("malignant_influence");
     public static final ResourceLocation AVARICE_MARK_ID = MalumBackport.id("avarice_mark");
+    public static final ResourceLocation WIND_TUNNEL_ID = MalumBackport.id("wind_tunnel");
 
     public static void onRegisterCapabilities(RegisterCapabilitiesEvent event) {
         event.register(GeasSoulCapability.class);
         event.register(MalignantInfluenceCapability.class);
         event.register(AvariceMarkCapability.class);
+        event.register(WindTunnelCapability.class);
     }
 
     public static void onAttachEntityCapabilities(AttachCapabilitiesEvent<Entity> event) {
         Entity entity = event.getObject();
+        event.addCapability(WIND_TUNNEL_ID, new SimpleProvider<>(WIND_TUNNEL, new WindTunnelCapability(),
+                WindTunnelCapability::serializeNBT, WindTunnelCapability::deserializeNBT));
         if (entity instanceof LivingEntity) {
             event.addCapability(GEAS_SOUL_ID, new SimpleProvider<>(GEAS_SOUL, new GeasSoulCapability(),
                     GeasSoulCapability::serializeNBT, GeasSoulCapability::deserializeNBT));
@@ -123,6 +128,13 @@ public class ModCapabilities {
             return Optional.empty();
         }
         return itemEntity.getCapability(AVARICE_MARK).resolve();
+    }
+
+    public static Optional<WindTunnelCapability> getWindTunnel(Entity entity) {
+        if (entity == null) {
+            return Optional.empty();
+        }
+        return entity.getCapability(WIND_TUNNEL).resolve();
     }
 
     private static class SimpleProvider<T> implements ICapabilitySerializable<CompoundTag> {

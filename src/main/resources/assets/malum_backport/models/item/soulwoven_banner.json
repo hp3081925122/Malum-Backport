@@ -1,0 +1,86 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "malum_backport:item/soulwoven_banner_sequence",
+      "predicate": {
+        "malum_backport:pattern": 1.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_sword",
+      "predicate": {
+        "malum_backport:pattern": 2.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_spawn",
+      "predicate": {
+        "malum_backport:pattern": 3.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_sanity",
+      "predicate": {
+        "malum_backport:pattern": 4.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_breeze",
+      "predicate": {
+        "malum_backport:pattern": 5.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_breath",
+      "predicate": {
+        "malum_backport:pattern": 6.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_break",
+      "predicate": {
+        "malum_backport:pattern": 7.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_burn",
+      "predicate": {
+        "malum_backport:pattern": 8.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_hunger",
+      "predicate": {
+        "malum_backport:pattern": 9.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_horns",
+      "predicate": {
+        "malum_backport:pattern": 10.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_heft",
+      "predicate": {
+        "malum_backport:pattern": 11.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_hallucination",
+      "predicate": {
+        "malum_backport:pattern": 12.0
+      }
+    },
+    {
+      "model": "malum_backport:item/soulwoven_banner_colorful_world",
+      "predicate": {
+        "malum_backport:pattern": 13.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "malum_backport:item/soulwoven_banner_default"
+  }
+}

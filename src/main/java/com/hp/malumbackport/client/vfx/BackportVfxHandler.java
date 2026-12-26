@@ -66,6 +66,13 @@ public class BackportVfxHandler {
             case ENTROPIC_BOLT_IMPACT -> spawnEntropicImpact(level, pos);
             case AVARICE_FORTUNE -> spawnAvariceBurst(level, pos, 12);
             case WIND_BURST -> spawnWindBurst(level, pos, extra.contains("radius") ? extra.getFloat("radius") : 3.0f);
+            case SPIRIT_DIODE_OPEN -> spawnDiodeToggle(level, pos, true);
+            case SPIRIT_DIODE_CLOSE -> spawnDiodeToggle(level, pos, false);
+            case WIND_TRAIL -> spawnWindTrail(level, pos, extra);
+            case BANNER_APPLY_GLOW -> spawnBannerGlow(level, pos, extra, true);
+            case BANNER_REMOVE_GLOW -> spawnBannerGlow(level, pos, extra, false);
+            case SCARSTONE_FORMS -> spawnRadialSpiritImpact(level, pos, SpiritTypeRegistry.ELDRITCH_SPIRIT, new Color(138, 124, 165), 18, 0.16f);
+            case SUSPICIOUS_DEVICE_PRIMER -> spawnSuspiciousPrimer(level, pos);
         }
     }
 
@@ -326,6 +333,81 @@ public class BackportVfxHandler {
                     .setMotion(Math.cos(angle) * speed, 0.04D, Math.sin(angle) * speed)
                     .enableNoClip()
                     .spawn(level, pos.x, pos.y, pos.z);
+        }
+    }
+
+    private static void spawnDiodeToggle(Level level, Vec3 pos, boolean open) {
+        Color c1 = open ? new Color(255, 198, 92) : new Color(180, 125, 235);
+        Color c2 = open ? new Color(235, 92, 58) : new Color(86, 48, 138);
+        RandomSource rand = level.random;
+        for (int i = 0; i < 14; i++) {
+            double angle = (Math.PI * 2.0D * i) / 14.0D;
+            double speed = open ? 0.07D : -0.04D;
+            Vec3 spawnPos = open ? pos : pos.add(Math.cos(angle) * 0.45D, 0.0D, Math.sin(angle) * 0.45D);
+            WorldParticleBuilder.create(LodestoneParticleRegistry.SPARK_PARTICLE)
+                    .setScaleData(GenericParticleData.create(0.18f, 0.0f).build())
+                    .setTransparencyData(GenericParticleData.create(0.9f, 0.0f).build())
+                    .setColorData(ColorParticleData.create(c1, c2).build())
+                    .setLifetime(14 + rand.nextInt(6))
+                    .setMotion(Math.cos(angle) * speed, open ? 0.03D : 0.01D, Math.sin(angle) * speed)
+                    .enableNoClip()
+                    .spawn(level, spawnPos.x, spawnPos.y, spawnPos.z);
+        }
+    }
+
+    private static void spawnWindTrail(Level level, Vec3 pos, CompoundTag extra) {
+        double vx = extra.getDouble("vx");
+        double vy = extra.getDouble("vy");
+        double vz = extra.getDouble("vz");
+        RandomSource rand = level.random;
+        for (int i = 0; i < 4; i++) {
+            WorldParticleBuilder.create(LodestoneParticleRegistry.WISP_PARTICLE)
+                    .setScaleData(GenericParticleData.create(0.22f, 0.0f).setEasing(Easing.SINE_OUT).build())
+                    .setTransparencyData(GenericParticleData.create(0.6f, 0.0f).build())
+                    .setColorData(ColorParticleData.create(WIND_CYAN, WIND_PALE).build())
+                    .setLifetime(12 + rand.nextInt(6))
+                    .setRandomOffset(0.35D, 0.35D, 0.35D)
+                    .setMotion(vx, vy, vz)
+                    .enableNoClip()
+                    .spawn(level, pos.x, pos.y, pos.z);
+        }
+    }
+
+    private static void spawnBannerGlow(Level level, Vec3 pos, CompoundTag extra, boolean apply) {
+        String spiritId = extra.getString("spirit");
+        MalumSpiritType spirit = SpiritTypeRegistry.SPIRITS.getOrDefault(spiritId, SpiritTypeRegistry.ARCANE_SPIRIT);
+        Color c1 = spirit.getPrimaryColor();
+        Color c2 = apply ? spirit.getSecondaryColor() : Color.WHITE;
+        RandomSource rand = level.random;
+        for (int i = 0; i < 18; i++) {
+            double angle = rand.nextDouble() * Math.PI * 2.0D;
+            double speed = 0.05D + rand.nextDouble() * 0.06D;
+            WorldParticleBuilder.create(apply ? LodestoneParticleRegistry.STAR_PARTICLE : LodestoneParticleRegistry.WISP_PARTICLE)
+                    .setScaleData(GenericParticleData.create(0.22f, 0.0f).build())
+                    .setTransparencyData(GenericParticleData.create(0.9f, 0.0f).build())
+                    .setColorData(ColorParticleData.create(c1, c2).build())
+                    .setLifetime(18)
+                    .setRandomOffset(0.25D, 0.45D, 0.25D)
+                    .setMotion(Math.cos(angle) * speed, apply ? 0.04D : -0.02D, Math.sin(angle) * speed)
+                    .enableNoClip()
+                    .spawn(level, pos.x, pos.y, pos.z);
+        }
+    }
+
+    private static void spawnSuspiciousPrimer(Level level, Vec3 pos) {
+        RandomSource rand = level.random;
+        for (int i = 0; i < 26; i++) {
+            double angle = (Math.PI * 2.0D * i) / 26.0D;
+            double speed = 0.10D + rand.nextDouble() * 0.14D;
+            WorldParticleBuilder.create(LodestoneParticleRegistry.STAR_PARTICLE)
+                    .setScaleData(GenericParticleData.create(0.38f, 0.0f).setEasing(Easing.EXPO_OUT).build())
+                    .setTransparencyData(GenericParticleData.create(1.0f, 0.0f).build())
+                    .setColorData(ColorParticleData.create(ELDRITCH_LIGHT, CHAOS_FLAME).build())
+                    .setSpinData(SpinParticleData.createRandomDirection(rand, 0.22f).build())
+                    .setLifetime(24)
+                    .setMotion(Math.cos(angle) * speed, 0.08D + rand.nextDouble() * 0.12D, Math.sin(angle) * speed)
+                    .enableNoClip()
+                    .spawn(level, pos.x, pos.y + 0.6D, pos.z);
         }
     }
 }

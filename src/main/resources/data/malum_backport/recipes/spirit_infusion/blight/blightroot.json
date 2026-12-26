@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:blighted_gunk",
+    "count": 2
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:hanging_roots",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:blightroot",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "earthen",
+      "count": 2
+    },
+    {
+      "type": "wicked",
+      "count": 2
+    }
+  ]
+}

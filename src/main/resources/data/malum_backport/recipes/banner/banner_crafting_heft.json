@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "malum_backport:soulwoven_banner"
+    },
+    {
+      "item": "malum:astral_weave"
+    }
+  ],
+  "result": {
+    "item": "malum_backport:soulwoven_banner",
+    "count": 1,
+    "nbt": "{Pattern:\"heft\"}"
+  }
+}

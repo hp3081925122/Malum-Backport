@@ -33,7 +33,14 @@ public class SpawnBackportParticlePacket {
         UNWINDING_CHAOS_CHARGE,
         ENTROPIC_BOLT_IMPACT,
         AVARICE_FORTUNE,
-        WIND_BURST
+        WIND_BURST,
+        SPIRIT_DIODE_OPEN,
+        SPIRIT_DIODE_CLOSE,
+        WIND_TRAIL,
+        BANNER_APPLY_GLOW,
+        BANNER_REMOVE_GLOW,
+        SCARSTONE_FORMS,
+        SUSPICIOUS_DEVICE_PRIMER
     }
 
     public final EffectId effectId;

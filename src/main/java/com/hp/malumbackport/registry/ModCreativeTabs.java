@@ -2,6 +2,7 @@ package com.hp.malumbackport.registry;
 
 import com.hp.malumbackport.MalumBackport;
 import com.hp.malumbackport.content.item.GeasItem;
+import com.hp.malumbackport.content.world.SoulwovenBannerBlockItem;
 import com.hp.malumbackport.core.system.GeasEffectType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -11,7 +12,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 
 /**
- * 附属创造模式物品栏注册表：收录一期全部新增物品与全部 37 种誓约（Geas）物品堆栈。
+ * 附属创造模式物品栏注册表：收录一二期全部新增物品、14 种灵魂织锦旗帜与全部 37 种誓约堆栈。
  */
 public class ModCreativeTabs {
 
@@ -23,6 +24,7 @@ public class ModCreativeTabs {
                     .title(Component.translatable("itemGroup." + MalumBackport.MOD_ID + ".main"))
                     .icon(() -> new ItemStack(ModItems.SOULBINDING_BRAZIER.get()))
                     .displayItems((params, output) -> {
+                        // 一期核心装备与道具
                         output.accept(ModItems.SOULBINDING_BRAZIER.get());
                         output.accept(ModItems.PARACAUSAL_FLAME.get());
                         output.accept(ModItems.SUNDERING_ANCHOR.get());
@@ -35,6 +37,50 @@ public class ModCreativeTabs {
                         output.accept(ModItems.WIND_NUCLEUS.get());
                         output.accept(ModItems.ZEPHYR_IMPETUS.get());
                         output.accept(ModItems.FRACTURED_ZEPHYR_IMPETUS.get());
+
+                        // 二期波形红石与风道机械
+                        output.accept(ModItems.ARTIFICERS_CLAW.get());
+                        output.accept(ModItems.WAVECHARGER.get());
+                        output.accept(ModItems.WAVEBANKER.get());
+                        output.accept(ModItems.WAVEMAKER.get());
+                        output.accept(ModItems.WAVEBREAKER.get());
+                        output.accept(ModItems.GUST_IGNITER.get());
+                        output.accept(ModItems.WIND_TUNNEL.get());
+                        output.accept(ModItems.WAVEFORM_RUNEWOOD_TOTEM_BASE.get());
+                        output.accept(ModItems.WAVEFORM_SOULWOOD_TOTEM_BASE.get());
+
+                        // 二期 4 项坩埚核心增幅
+                        output.accept(ModItems.SYMPATHY_DRIVE.get());
+                        output.accept(ModItems.SUSPICIOUS_DEVICE.get());
+                        output.accept(ModItems.CAUSTIC_CATALYST.get());
+                        output.accept(ModItems.RESONANCE_TUNER.get());
+
+                        // 二期瘢石、奇异水晶与腐化植物
+                        output.accept(ModItems.SCARSTONE.get());
+                        output.accept(ModItems.STRANGE_CRYSTAL.get());
+                        output.accept(ModItems.LARGE_STRANGE_CRYSTAL.get());
+                        output.accept(ModItems.STRANGEROOT.get());
+                        output.accept(ModItems.BLIGHT.get());
+                        output.accept(ModItems.BLIGHTPEARL.get());
+                        output.accept(ModItems.BLIGHTROOT.get());
+
+                        // 二期 8 色精魂彩釉陶瓦
+                        output.accept(ModItems.SACRED_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.WICKED_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.ARCANE_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.ELDRITCH_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.AERIAL_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.AQUEOUS_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.EARTHEN_VARNISHED_TERRACOTTA.get());
+                        output.accept(ModItems.INFERNAL_VARNISHED_TERRACOTTA.get());
+
+                        // 二期灵魂织锦丝绸与全部 14 种旗帜纹样
+                        output.accept(ModItems.SOULWOVEN_SILK.get());
+                        for (ItemStack banner : SoulwovenBannerBlockItem.getAllPatternStacks(ModItems.SOULWOVEN_BANNER.get())) {
+                            output.accept(banner);
+                        }
+
+                        // 一期全部 37 种誓约堆栈
                         for (GeasEffectType geasType : ModGeasEffectTypes.values()) {
                             ItemStack geasStack = geasType.createDefaultStack();
                             geasStack.getOrCreateTag().putBoolean(GeasItem.NBT_CREATIVE, true);

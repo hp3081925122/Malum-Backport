@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "malum:blighted_gunk",
+    "count": 2
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 1
+    }
+  ],
+  "output": {
+    "item": "malum_backport:blightpearl",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "aqueous",
+      "count": 2
+    },
+    {
+      "type": "eldritch",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "malum:soulwood_growth",
+    "malum:blighted_growth",
+    "malum_backport:blightpearl",
+    "malum_backport:blightroot",
+    "malum:clinging_blight"
+  ]
+}

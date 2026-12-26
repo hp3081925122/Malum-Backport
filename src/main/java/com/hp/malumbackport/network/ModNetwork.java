@@ -40,6 +40,22 @@ public class ModNetwork {
         CHANNEL.registerMessage(nextId++, SpawnBackportParticlePacket.class,
                 SpawnBackportParticlePacket::encode, SpawnBackportParticlePacket::decode, SpawnBackportParticlePacket::handle,
                 Optional.of(NetworkDirection.PLAY_TO_CLIENT));
+        CHANNEL.registerMessage(nextId++, SyncWindTunnelPacket.class,
+                SyncWindTunnelPacket::encode, SyncWindTunnelPacket::decode, SyncWindTunnelPacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_CLIENT));
+        CHANNEL.registerMessage(nextId++, SpiritDiodeVisualUpdatePacket.class,
+                SpiritDiodeVisualUpdatePacket::encode, SpiritDiodeVisualUpdatePacket::decode, SpiritDiodeVisualUpdatePacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_CLIENT));
+        CHANNEL.registerMessage(nextId++, SpiritDiodeStateUpdatePacket.class,
+                SpiritDiodeStateUpdatePacket::encode, SpiritDiodeStateUpdatePacket::decode, SpiritDiodeStateUpdatePacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_SERVER));
+        CHANNEL.registerMessage(nextId++, GustGizmoStateUpdatePacket.class,
+                GustGizmoStateUpdatePacket::encode, GustGizmoStateUpdatePacket::decode, GustGizmoStateUpdatePacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_SERVER));
+    }
+
+    public static void sendToServer(Object packet) {
+        CHANNEL.sendToServer(packet);
     }
 
     public static void sendToTrackingAndSelf(Entity entity, Object packet) {

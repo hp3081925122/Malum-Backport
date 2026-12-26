@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "malum:blighted_earth",
+    "malum:blighted_soil",
+    "malum_backport:blight",
+    "malum:blighted_growth",
+    "malum_backport:blightpearl",
+    "malum_backport:blightroot",
+    "malum:clinging_blight",
+    "malum:mass_of_blighted_gunk"
+  ]
+}

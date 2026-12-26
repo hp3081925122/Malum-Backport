@@ -1,0 +1,31 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "item": "minecraft:copper_block",
+    "count": 1
+  },
+  "extra_items": [
+    {
+      "item": "minecraft:redstone",
+      "count": 4
+    },
+    {
+      "item": "malum_backport:wind_nucleus",
+      "count": 2
+    },
+    {
+      "tag": "malum:runewood_planks",
+      "count": 2
+    }
+  ],
+  "output": {
+    "item": "malum_backport:wind_tunnel",
+    "count": 4
+  },
+  "spirits": [
+    {
+      "type": "aerial",
+      "count": 8
+    }
+  ]
+}

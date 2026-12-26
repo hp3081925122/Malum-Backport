@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "malum_backport:block/waveform_soulwood_totem_base"
+    }
+  }
+}
